@@ -20,11 +20,13 @@ describe('Music Lab 音源', () => {
     expect(findSource('missing').id).toBe(MUSIC_SOURCES[0]!.id)
   })
 
-  it('没有本地代理时禁用依赖代理的音源，Audius 网页版仍可用', () => {
-    expect(sourceAvailable(findSource('gd-netease'))).toBe(true)
+  it('没有本地代理时禁用依赖代理的音源，千千 / Audius 网页版仍可用', () => {
+    expect(sourceAvailable(findSource('gd-netease'))).toBe(false)
     expect(sourceAvailable(findSource('bilibili'))).toBe(false)
     expect(sourceAvailable(findSource('kuwo'))).toBe(false)
     expect(sourceAvailable(findSource('itunes'))).toBe(false)
+    expect(sourceAvailable(findSource('migu'))).toBe(false)
+    expect(sourceAvailable(findSource('qianqian'))).toBe(true)
     expect(sourceAvailable(findSource('audius'))).toBe(true)
   })
 })

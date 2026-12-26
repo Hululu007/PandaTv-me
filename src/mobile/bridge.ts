@@ -260,6 +260,9 @@ export async function installMobileBridge(): Promise<PandaBridge> {
     },
   }
 
+  // 把已解析的原生配置回写到 __PANDA_NATIVE__（含 token），渲染层据此判断是否真的有本地代理
+  // （纯静态网页版 token 为空，退化为浏览器直连）。
+  try { window.__PANDA_NATIVE__ = { token: cfg.token, platform: cfg.platform, version: cfg.version, arch: cfg.arch, origin: cfg.origin, fixturePort: cfg.fixturePort } } catch { /* ignore */ }
   window.panda = bridge
   return bridge
 }

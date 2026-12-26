@@ -12,6 +12,7 @@ import { back, go, handleBack, onRouteLeave, searchPath, searchTerm, submitSearc
 import { pageMemory, pageMemoryKey } from './page-memory'
 import { ChannelPage, DetailPage, HomePage, LibraryPage, mediaTypes, PersonPage, MobileWatchPage, RecoveryPage, SearchPage, SettingsPage } from './pages'
 import { MusicLabPage } from './music/MusicLabPage'
+import { hasMusicProxy } from './music/http'
 import { isMobilePlatform, useDeviceLayout, type FormFactor } from './device'
 const Player = lazy(() => import('./Player'))
 
@@ -465,6 +466,7 @@ function AppContent() {
       document.removeEventListener('focusout', stop)
     }
   }, [platform, formFactor])
+  const webPreview = Boolean(user.ready) && !hasMusicProxy()
   let page: ReactNode
   if (user.error) page = <RecoveryPage error={user.error} />
   else if (!user.ready) page = <main className="page"><Spinner /></main>
@@ -478,8 +480,8 @@ function AppContent() {
     <header className="player__top"><IconButton name="arrow-left" className="icon-btn--lg" label={t.action.back} onClick={() => back('/detail/' + playing[1])} /></header>
     <div className="player__center"><span className="spinner" role="status" aria-label={extra.loading} /></div>
   </main>}><Player key={route.key} id={playing[1]} episode={Number(playing[2]) || 0} requestedKey={route.query.get('issue') ?? undefined} /></Suspense>
-  else if (route.path === '/') page = <HomePage />
-  else if (route.path.startsWith('/channel/') && mediaTypes.includes(route.path.slice(9) as MediaType)) page = <ChannelPage key={route.path} type={route.path.slice(9) as MediaType} params={route.query} />
+  else if (route.path === '/') page = webPreview ? <WebPreviewPage /> : <HomePage />
+  else if (route.path.startsWith('/channel/') && mediaTypes.includes(route.path.slice(9) as MediaType)) page = webPreview ? <WebPreviewPage /> : <ChannelPage key={route.path} type={route.path.slice(9) as MediaType} params={route.query} />
   else if (detailing) page = <DetailPage id={detailing[1]} key={route.path} />
   else if (/^\/person\/\d+$/.test(route.path)) page = <PersonPage id={route.path.slice(8)} key={route.path} />
   else if (route.path === '/search') page = searchQuery ? <SearchPage key={searchQuery} query={searchQuery} /> : <SearchHome />
@@ -495,6 +497,13 @@ function AppContent() {
     {showBottomNav && <BottomNav path={route.path} />}
     {!mobile && platform !== 'darwin' && <WindowControls state={windowState} />}
   </div>
+}
+
+/** 纯静态网页版（没有本地代理）进不了豆瓣推荐与播放源解析，明确提示而不是反复报“网络错误”。 */
+function WebPreviewPage() {
+  return <main className="page"><EmptyState icon="music" text="当前是纯网页版预览：影视推荐、频道与播放需要桌面端或手机客户端的本地代理，浏览器里用不了；音乐 Lab 可以直接使用（千千音乐、Audius）。">
+    <a className="btn btn--primary" href="#/lab/music">进入音乐 Lab</a>
+  </EmptyState></main>
 }
 
 class AppErrorBoundary extends Component<{ children: ReactNode }, { error: unknown }> {

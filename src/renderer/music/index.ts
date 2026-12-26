@@ -23,12 +23,12 @@ import type { MusicQuality, MusicSourceOption, MusicTrack } from './types'
 export type { MusicQuality, MusicSourceOption, MusicTrack }
 
 export const MUSIC_SOURCES: MusicSourceOption[] = [
-  { id: 'gd-netease', label: '网易云音乐', short: '网易', provider: 'gd', qualities: ['128', '192', '320', '740', '999'] },
-  { id: 'gd-tidal', label: 'TIDAL', short: 'TIDAL', provider: 'gd', qualities: ['128', '192', '320'] },
-  { id: 'gd-joox', label: 'JOOX', short: 'JOOX', provider: 'gd', qualities: ['128', '192', '320', '740', '999'] },
-  { id: 'gd-apple', label: 'Apple Music', short: 'Apple', provider: 'gd', qualities: ['128', '192', '320'] },
-  { id: 'gd-ytmusic', label: 'YouTube Music', short: 'YTM', provider: 'gd', qualities: ['128', '192'] },
-  { id: 'gd-embeat', label: 'Embeat', short: 'Embeat', provider: 'gd', qualities: ['128', '192', '320'] },
+  { id: 'gd-netease', label: '网易云音乐', short: '网易', provider: 'gd', qualities: ['128', '192', '320', '740', '999'], needsProxy: true },
+  { id: 'gd-tidal', label: 'TIDAL', short: 'TIDAL', provider: 'gd', qualities: ['128', '192', '320'], needsProxy: true },
+  { id: 'gd-joox', label: 'JOOX', short: 'JOOX', provider: 'gd', qualities: ['128', '192', '320', '740', '999'], needsProxy: true },
+  { id: 'gd-apple', label: 'Apple Music', short: 'Apple', provider: 'gd', qualities: ['128', '192', '320'], needsProxy: true },
+  { id: 'gd-ytmusic', label: 'YouTube Music', short: 'YTM', provider: 'gd', qualities: ['128', '192'], needsProxy: true },
+  { id: 'gd-embeat', label: 'Embeat', short: 'Embeat', provider: 'gd', qualities: ['128', '192', '320'], needsProxy: true },
   { id: 'bilibili', label: 'B 站音乐', short: 'B 站', provider: 'bilibili', needsProxy: true },
   { id: 'kuwo', label: '酷我音乐', short: '酷我', provider: 'kuwo', qualities: ['128', '192', '320'], needsProxy: true },
   { id: 'audius', label: 'Audius', short: 'Audius', provider: 'audius' },

@@ -36,7 +36,9 @@ const SOURCE_GROUPS: Array<{ label: string; hint: string; ids: string[] }> = [
 ]
 
 export function MusicLabPage() {
-  const [sourceId, setSourceId] = useState('gd-netease')
+  // 纯网页版（无本地代理）默认落到可直接跨域访问的千千音乐，避免一进来就报网络错误；
+  // GD 音乐台的接口不带 CORS 头，只在桌面端 / 手机客户端里可用。
+  const [sourceId, setSourceId] = useState(() => (hasMusicProxy() ? 'gd-netease' : 'qianqian'))
   const [input, setInput] = useState('')
   const [query, setQuery] = useState('')
   const [quality, setQuality] = useState('320')
@@ -168,7 +170,7 @@ export function MusicLabPage() {
           </div>
         </div>}
         {sourceId === 'kugou' && proxyReady && <KugouLoginPanel />}
-        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我、酷狗、咪咕与 iTunes 试听需要本地代理，网页版里会自动禁用。</p>}
+        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我、酷狗、咪咕、iTunes 试听与 GD 音乐台需要本地代理，网页版里会自动禁用；可直接使用千千音乐与 Audius。</p>}
       </section>
 
       <section className="music-lab__results" aria-live="polite">

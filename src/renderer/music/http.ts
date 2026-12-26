@@ -4,9 +4,16 @@ import { isMobilePlatform } from '../device'
 export const MUSIC_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 
-/** 走了本地代理（桌面主进程 / 移动端回环代理）才有 `window.panda.music`。 */
+/**
+ * 是否真的有“本地代理”可用：
+ *  · 桌面端：preload 注入了 `window.panda.music`（主进程 fetch，无 CORS 限制）；
+ *  · 手机客户端：移动桥注入 `window.panda.music` 且带有原生宿主 token（走 127.0.0.1 回环代理）；
+ *  · 纯静态网页版：`window.panda.music` 也存在，但没有 token，只是浏览器 fetch 的兜底，不算代理。
+ */
 export function hasMusicProxy(): boolean {
-  return typeof window !== 'undefined' && Boolean(window.panda?.music)
+  if (typeof window === 'undefined' || !window.panda?.music) return false
+  const native = (window as unknown as { __PANDA_NATIVE__?: { token?: string } }).__PANDA_NATIVE__
+  return native ? Boolean(native.token) : true
 }
 
 function isDesktopShell(): boolean {
