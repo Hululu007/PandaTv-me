@@ -1,0 +1,1633 @@
+{
+  "../../THIRD_PARTY_NOTICES-legacy.md?raw": {
+    "file": "assets/THIRD_PARTY_NOTICES-legacy-DVpJGCud.js",
+    "name": "THIRD_PARTY_NOTICES",
+    "src": "../../THIRD_PARTY_NOTICES-legacy.md?raw",
+    "isDynamicEntry": true
+  },
+  "../../THIRD_PARTY_NOTICES.md?raw": {
+    "file": "assets/THIRD_PARTY_NOTICES-CyK1S49C.js",
+    "name": "THIRD_PARTY_NOTICES",
+    "src": "../../THIRD_PARTY_NOTICES.md?raw",
+    "isDynamicEntry": true
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2": {
+    "file": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2": {
+    "file": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2": {
+    "file": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": {
+    "file": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+  },
+  "../../node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2": {
+    "file": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+    "src": "../../node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+  },
+  "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser-legacy.mjs": {
+    "file": "assets/emscripten-module.browser-legacy-Yge7kzBG.js",
+    "name": "emscripten-module.browser",
+    "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser-legacy.mjs",
+    "isDynamicEntry": true,
+    "assets": [
+      "assets/emscripten-module-B1g2L2eS.wasm"
+    ]
+  },
+  "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser.mjs": {
+    "file": "assets/emscripten-module.browser-DJMUW0GQ.js",
+    "name": "emscripten-module.browser",
+    "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser.mjs",
+    "isDynamicEntry": true,
+    "assets": [
+      "assets/emscripten-module-B1g2L2eS.wasm"
+    ]
+  },
+  "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.wasm": {
+    "file": "assets/emscripten-module-B1g2L2eS.wasm",
+    "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.wasm"
+  },
+  "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi-legacy.mjs": {
+    "file": "assets/ffi-legacy-sfRxJebg.js",
+    "name": "ffi",
+    "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi-legacy.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_js-spider-legacy-CvL8eRPb.js",
+      "index-legacy.html",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_playback-metrics-legacy-JZRLob0H.js",
+      "_local-spiders-legacy-C5aGliEZ.js",
+      "_index-legacy-DtoC31Xs.js",
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "_custom-routes-legacy-Ceac1OWs.js"
+    ]
+  },
+  "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi.mjs": {
+    "file": "assets/ffi-DmHPZtB2.js",
+    "name": "ffi",
+    "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_js-spider-BxR7x8rn.js",
+      "index.html",
+      "_bridge-CHgAlPJj.js",
+      "_hash-CzKd-X9J.js",
+      "_playback-metrics-CIkCay58.js",
+      "_local-spiders-C5CVE83b.js",
+      "_index-D32G0C3j.js",
+      "__commonjsHelpers-BvkkSqj2.js",
+      "_custom-routes-DlW43iur.js"
+    ]
+  },
+  "../../node_modules/hls.js/dist/hls-legacy.mjs": {
+    "file": "assets/hls-legacy-AbArxezZ.js",
+    "name": "hls",
+    "src": "../../node_modules/hls.js/dist/hls-legacy.mjs",
+    "isDynamicEntry": true
+  },
+  "../../node_modules/hls.js/dist/hls.mjs": {
+    "file": "assets/hls-BF1TrbVl.js",
+    "name": "hls",
+    "src": "../../node_modules/hls.js/dist/hls.mjs",
+    "isDynamicEntry": true
+  },
+  "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs": {
+    "file": "assets/module-asyncify-2EFITU5U-legacy-CyByaBAr.js",
+    "name": "module-asyncify-2EFITU5U",
+    "src": "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_js-spider-legacy-CvL8eRPb.js",
+      "index-legacy.html",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_playback-metrics-legacy-JZRLob0H.js",
+      "_local-spiders-legacy-C5aGliEZ.js",
+      "_index-legacy-DtoC31Xs.js",
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "_custom-routes-legacy-Ceac1OWs.js"
+    ]
+  },
+  "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs": {
+    "file": "assets/module-asyncify-2EFITU5U-B2AojXZa.js",
+    "name": "module-asyncify-2EFITU5U",
+    "src": "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_js-spider-BxR7x8rn.js",
+      "index.html",
+      "_bridge-CHgAlPJj.js",
+      "_hash-CzKd-X9J.js",
+      "_playback-metrics-CIkCay58.js",
+      "_local-spiders-C5CVE83b.js",
+      "_index-D32G0C3j.js",
+      "__commonjsHelpers-BvkkSqj2.js",
+      "_custom-routes-DlW43iur.js"
+    ]
+  },
+  "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es-legacy.js": {
+    "file": "assets/ResizeObserver.es-legacy-Cj5kFBhO.js",
+    "name": "ResizeObserver.es",
+    "src": "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es-legacy.js",
+    "isDynamicEntry": true
+  },
+  "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es.js": {
+    "file": "assets/ResizeObserver.es-DtBNtkkZ.js",
+    "name": "ResizeObserver.es",
+    "src": "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es.js",
+    "isDynamicEntry": true
+  },
+  "../../resources/LICENSE-lucide-legacy.txt?raw": {
+    "file": "assets/LICENSE-lucide-legacy-D2_M_xEF.js",
+    "name": "LICENSE-lucide",
+    "src": "../../resources/LICENSE-lucide-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/LICENSE-lucide.txt?raw": {
+    "file": "assets/LICENSE-lucide-Dv4eqzq2.js",
+    "name": "LICENSE-lucide",
+    "src": "../../resources/LICENSE-lucide.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/LICENSE-pinyin-pro-legacy.txt?raw": {
+    "file": "assets/LICENSE-pinyin-pro-legacy-CHqpCrOh.js",
+    "name": "LICENSE-pinyin-pro",
+    "src": "../../resources/LICENSE-pinyin-pro-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/LICENSE-pinyin-pro.txt?raw": {
+    "file": "assets/LICENSE-pinyin-pro-BB_FfsJc.js",
+    "name": "LICENSE-pinyin-pro",
+    "src": "../../resources/LICENSE-pinyin-pro.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/dependency-licenses-legacy.json": {
+    "file": "assets/dependency-licenses-legacy-DeJThE_G.js",
+    "name": "dependency-licenses",
+    "src": "../../resources/dependency-licenses-legacy.json",
+    "isDynamicEntry": true
+  },
+  "../../resources/dependency-licenses.json": {
+    "file": "assets/dependency-licenses-C8ugzU4r.js",
+    "name": "dependency-licenses",
+    "src": "../../resources/dependency-licenses.json",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/AGPL-3.0-legacy.txt?raw": {
+    "file": "assets/AGPL-3.0-legacy-DzqU59mo.js",
+    "name": "AGPL-3.0",
+    "src": "../../resources/licenses/AGPL-3.0-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/AGPL-3.0.txt?raw": {
+    "file": "assets/AGPL-3.0-03obJfiD.js",
+    "name": "AGPL-3.0",
+    "src": "../../resources/licenses/AGPL-3.0.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/Apache-2.0-legacy.txt?raw": {
+    "file": "assets/Apache-2.0-legacy-CV36oo0C.js",
+    "name": "Apache-2.0",
+    "src": "../../resources/licenses/Apache-2.0-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/Apache-2.0.txt?raw": {
+    "file": "assets/Apache-2.0-tgZ3mvox.js",
+    "name": "Apache-2.0",
+    "src": "../../resources/licenses/Apache-2.0.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/Brotli-MIT-legacy.txt?raw": {
+    "file": "assets/Brotli-MIT-legacy-a3alRusK.js",
+    "name": "Brotli-MIT",
+    "src": "../../resources/licenses/Brotli-MIT-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/Brotli-MIT.txt?raw": {
+    "file": "assets/Brotli-MIT-CvWEnj9m.js",
+    "name": "Brotli-MIT",
+    "src": "../../resources/licenses/Brotli-MIT.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/MPL-2.0-legacy.txt?raw": {
+    "file": "assets/MPL-2.0-legacy-5r4CB0Tx.js",
+    "name": "MPL-2.0",
+    "src": "../../resources/licenses/MPL-2.0-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/MPL-2.0.txt?raw": {
+    "file": "assets/MPL-2.0-ZET7kJpA.js",
+    "name": "MPL-2.0",
+    "src": "../../resources/licenses/MPL-2.0.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/OkHttp-Public-Suffix-NOTICE-legacy.txt?raw": {
+    "file": "assets/OkHttp-Public-Suffix-NOTICE-legacy-DX22AlDu.js",
+    "name": "OkHttp-Public-Suffix-NOTICE",
+    "src": "../../resources/licenses/OkHttp-Public-Suffix-NOTICE-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/OkHttp-Public-Suffix-NOTICE.txt?raw": {
+    "file": "assets/OkHttp-Public-Suffix-NOTICE-Br8jUiBp.js",
+    "name": "OkHttp-Public-Suffix-NOTICE",
+    "src": "../../resources/licenses/OkHttp-Public-Suffix-NOTICE.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/SLF4J-MIT-legacy.txt?raw": {
+    "file": "assets/SLF4J-MIT-legacy-DeLxHGAW.js",
+    "name": "SLF4J-MIT",
+    "src": "../../resources/licenses/SLF4J-MIT-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/SLF4J-MIT.txt?raw": {
+    "file": "assets/SLF4J-MIT-DOv7P3Kn.js",
+    "name": "SLF4J-MIT",
+    "src": "../../resources/licenses/SLF4J-MIT.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_babel_runtime/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Dtstz8q2.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_babel_runtime/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_babel_runtime/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-Be1B8QEf.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_babel_runtime/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_base-ui_react/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-7e92v9F8.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_base-ui_react/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_base-ui_react/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DdWhGbww.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_base-ui_react/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_base-ui_utils/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Bdq5SR--.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_base-ui_utils/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_base-ui_utils/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-B4i-nNce.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_base-ui_utils/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_core/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Dt6SoMiB.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_core/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_core/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CKsvXzNt.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_core/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_dom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CdvHDAff.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_dom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_dom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CHeYSHxI.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_dom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CmwskN85.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-D_yxlgjM.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_utils/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Em7LyEou.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_utils/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_floating-ui_utils/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-U64mSVUE.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_floating-ui_utils/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CMdA8zDW.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CQfit1Qv.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CzFrAB4y.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-Df6QFQpG.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-j2Ticl_o.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-XsEaM1IZ.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-DMApRV1r.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CqefKtPr.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CXM0EvgH.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C63uN0JR.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_types_react/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BT-AD1ID.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_types_react/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_types_react/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C7xGV4oj.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_types_react/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_xmldom_xmldom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CdFk9Yhq.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_xmldom_xmldom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/_xmldom_xmldom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C18yCZrp.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/_xmldom_xmldom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BAK0wie3.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CKEk8mYd.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/android-native-legacy.txt?raw": {
+    "file": "assets/android-native-legacy-CbbMvPH-.js",
+    "name": "android-native",
+    "src": "../../resources/licenses/android-native-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/android-native.txt?raw": {
+    "file": "assets/android-native-ClOQpf2D.js",
+    "name": "android-native",
+    "src": "../../resources/licenses/android-native.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/boolbase/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-m_o5uZjC.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/boolbase/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/boolbase/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-URFXz_RO.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/boolbase/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/core-js/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-yFuUudLd.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/core-js/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/core-js/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DdjtkiWI.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/core-js/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/crypto-js/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BNdTYVIw.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/crypto-js/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/crypto-js/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-BlZl487v.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/crypto-js/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/css-select/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-OpmzG-qW.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/css-select/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/css-select/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DQBcm3eQ.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/css-select/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/css-what/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Dou_MMwX.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/css-what/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/css-what/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DuszZqBg.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/css-what/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/cssomnom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-tgZ3mvox.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/cssomnom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/cssomnom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CV36oo0C.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/cssomnom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/csstype/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BuEpmiuS.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/csstype/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/csstype/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-By6ycDGi.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/csstype/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/d/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-xpU2lE8l.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/d/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/d/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy--JreSssK.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/d/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/danmu.js/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BXIHWgtu.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/danmu.js/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/danmu.js/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-BD0mqVwS.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/danmu.js/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/dom-serializer/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Cb-mGWHb.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/dom-serializer/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/dom-serializer/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CE01vmXS.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/dom-serializer/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domelementtype/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-cW3DU2wh.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domelementtype/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domelementtype/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-cyd_EB8J.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domelementtype/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domhandler/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CUsJPv8r.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domhandler/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domhandler/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-qtrOl2nG.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domhandler/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domutils/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BCR8X4iD.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domutils/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/domutils/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CuEMep1F.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/domutils/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/electron/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-51W_l1MO.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/electron/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/electron/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DwUCC0sv.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/electron/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/entities/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-DYwG1b-F.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/entities/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/entities/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-BEHlPrt7.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/entities/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es5-ext/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-B13KqzZd.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es5-ext/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es5-ext/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DQiTTQng.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es5-ext/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es6-iterator/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Cren_hqG.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es6-iterator/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es6-iterator/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-GoS-fBdJ.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es6-iterator/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es6-symbol/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CbiPMHkr.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es6-symbol/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/es6-symbol/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-B9r0iaj1.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/es6-symbol/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/esniff/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BTCmqcLx.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/esniff/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/esniff/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CNacIRA3.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/esniff/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/event-emitter/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-DvyLe5El.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/event-emitter/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/event-emitter/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-ELu3ff5Z.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/event-emitter/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/ext/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-D3pm_4bM.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/ext/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/ext/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DzwJiOEK.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/ext/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/hls.js/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BO1xtOIX.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/hls.js/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/hls.js/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CLP5GXUE.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/hls.js/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/html-escaper/LICENSE-legacy.txt?raw": {
+    "file": "assets/LICENSE-legacy-5acrRF8V.js",
+    "name": "LICENSE",
+    "src": "../../resources/licenses/html-escaper/LICENSE-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/html-escaper/LICENSE.txt?raw": {
+    "file": "assets/LICENSE-CuKGfZdl.js",
+    "name": "LICENSE",
+    "src": "../../resources/licenses/html-escaper/LICENSE.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/htmlparser2/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CzrtR-zC.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/htmlparser2/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/htmlparser2/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-Cv-JNdrP.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/htmlparser2/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/jsoup-MIT-legacy.txt?raw": {
+    "file": "assets/jsoup-MIT-legacy-DVzOd8qP.js",
+    "name": "jsoup-MIT",
+    "src": "../../resources/licenses/jsoup-MIT-legacy.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/jsoup-MIT.txt?raw": {
+    "file": "assets/jsoup-MIT-CxgJFPpW.js",
+    "name": "jsoup-MIT",
+    "src": "../../resources/licenses/jsoup-MIT.txt?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/linkedom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Cq1Z4qUW.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/linkedom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/linkedom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-BZMWTkU2.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/linkedom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/next-tick/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-w49qup4a.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/next-tick/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/next-tick/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-CiamTtw7.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/next-tick/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/nth-check/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-TX7D31Wl.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/nth-check/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/nth-check/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-zT4pipkA.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/nth-check/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-B0WGw3ha.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C4w2IxKi.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/react-dom/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-dJJYK1ud.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/react-dom/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/react-dom/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-Bi-pZMo8.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/react-dom/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/react/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CeRpkTSx.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/react/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/react/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-D5FFSngJ.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/react/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/regenerator-runtime/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-CLiPRB1U.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/regenerator-runtime/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/regenerator-runtime/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-D6Yc2_q6.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/regenerator-runtime/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/reselect/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-B5OQ9rIY.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/reselect/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/reselect/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-OLg_FkQN.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/reselect/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/resize-observer-polyfill/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BesbFLru.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/resize-observer-polyfill/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/resize-observer-polyfill/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-5fgTJz0N.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/resize-observer-polyfill/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/scheduler/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-B5BkaI6R.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/scheduler/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/scheduler/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-NHqBfH7N.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/scheduler/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/systemjs/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-m9IIdlmM.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/systemjs/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/systemjs/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C1hg_2pn.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/systemjs/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/type/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-Bfn0wkWm.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/type/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/type/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-C9nEd67L.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/type/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/uhyphen/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-BghpH3cN.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/uhyphen/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/uhyphen/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-DN4dJSEZ.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/uhyphen/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/use-sync-external-store/LICENSE?raw": {
+    "file": "assets/LICENSE_raw-nnZFG3Mi.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/use-sync-external-store/LICENSE?raw",
+    "isDynamicEntry": true
+  },
+  "../../resources/licenses/use-sync-external-store/LICENSE?raw-legacy": {
+    "file": "assets/LICENSE_raw-legacy-Cj7q-QwC.js",
+    "name": "LICENSE_raw",
+    "src": "../../resources/licenses/use-sync-external-store/LICENSE?raw-legacy",
+    "isDynamicEntry": true
+  },
+  "../../vite/legacy-polyfills": {
+    "file": "assets/polyfills-B_bTnYNs.js",
+    "name": "polyfills",
+    "src": "../../vite/legacy-polyfills",
+    "isEntry": true
+  },
+  "../../vite/legacy-polyfills-legacy": {
+    "file": "assets/polyfills-legacy-C6FqmRUx.js",
+    "name": "polyfills",
+    "src": "../../vite/legacy-polyfills-legacy",
+    "isEntry": true
+  },
+  "../main/danmu/service-legacy.ts": {
+    "file": "assets/service-legacy-DjUJ5xZa.js",
+    "name": "service",
+    "src": "../main/danmu/service-legacy.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_hash-legacy-BhLfDBgq.js",
+      "_bridge-legacy-oITC9LbQ.js",
+      "index-legacy.html",
+      "_playback-metrics-legacy-JZRLob0H.js"
+    ]
+  },
+  "../main/danmu/service.ts": {
+    "file": "assets/service-Cf5KC5Ny.js",
+    "name": "service",
+    "src": "../main/danmu/service.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_hash-CzKd-X9J.js",
+      "_bridge-CHgAlPJj.js",
+      "index.html",
+      "_playback-metrics-CIkCay58.js"
+    ]
+  },
+  "../renderer/MobileDanmuOverlay-legacy.tsx": {
+    "file": "assets/MobileDanmuOverlay-legacy-DggCA6u4.js",
+    "name": "MobileDanmuOverlay",
+    "src": "../renderer/MobileDanmuOverlay-legacy.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_App-legacy-CKydZcvP.js",
+      "_index-legacy-B-tTjz2Z.js",
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "_Player-legacy-Dg9gGbGG.js",
+      "index-legacy.html",
+      "_index-legacy-Bl1BhYw4.js",
+      "_index-legacy-FJVaYrOZ.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_rules-legacy-DgwTFABz.js",
+      "_drpy-script-legacy-B3Jvm3VY.js",
+      "_playback-metrics-legacy-JZRLob0H.js",
+      "_alignment-legacy-C6CUeOrj.js"
+    ]
+  },
+  "../renderer/MobileDanmuOverlay.tsx": {
+    "file": "assets/MobileDanmuOverlay-hYZERaIK.js",
+    "name": "MobileDanmuOverlay",
+    "src": "../renderer/MobileDanmuOverlay.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_App-DfN2w3Os.js",
+      "_index-BTdbaYDe.js",
+      "__commonjsHelpers-BvkkSqj2.js",
+      "_Player-CJMg8GOD.js",
+      "index.html",
+      "_index-BtIQMdgs.js",
+      "_index-BUW9V29z.js",
+      "_hash-CzKd-X9J.js",
+      "_rules-DAligSK2.js",
+      "_drpy-script-ChXQTntr.js",
+      "_playback-metrics-CIkCay58.js",
+      "_alignment-Bq9P2zeJ.js"
+    ]
+  },
+  "../renderer/brand/logo-mark.svg": {
+    "file": "assets/logo-mark-BHCvyW2z.svg",
+    "src": "../renderer/brand/logo-mark.svg"
+  },
+  "../renderer/icons/sprite.svg": {
+    "file": "assets/sprite-DEfArrkq.svg",
+    "src": "../renderer/icons/sprite.svg"
+  },
+  "_App-DfN2w3Os.js": {
+    "file": "assets/App-DfN2w3Os.js",
+    "name": "App",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_index-BTdbaYDe.js",
+      "_index-BtIQMdgs.js",
+      "_hash-CzKd-X9J.js",
+      "_rules-DAligSK2.js",
+      "_index-BUW9V29z.js",
+      "_drpy-script-ChXQTntr.js"
+    ],
+    "dynamicImports": [
+      "../../resources/licenses/_babel_runtime/LICENSE?raw",
+      "../../resources/licenses/_base-ui_react/LICENSE?raw",
+      "../../resources/licenses/_base-ui_utils/LICENSE?raw",
+      "../../resources/licenses/_floating-ui_core/LICENSE?raw",
+      "../../resources/licenses/_floating-ui_dom/LICENSE?raw",
+      "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw",
+      "../../resources/licenses/_floating-ui_utils/LICENSE?raw",
+      "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw",
+      "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw",
+      "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw",
+      "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw",
+      "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw",
+      "../../resources/licenses/_types_react/LICENSE?raw",
+      "../../resources/licenses/_xmldom_xmldom/LICENSE?raw",
+      "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw",
+      "../../resources/licenses/boolbase/LICENSE?raw",
+      "../../resources/licenses/core-js/LICENSE?raw",
+      "../../resources/licenses/crypto-js/LICENSE?raw",
+      "../../resources/licenses/css-select/LICENSE?raw",
+      "../../resources/licenses/css-what/LICENSE?raw",
+      "../../resources/licenses/cssomnom/LICENSE?raw",
+      "../../resources/licenses/csstype/LICENSE?raw",
+      "../../resources/licenses/d/LICENSE?raw",
+      "../../resources/licenses/danmu.js/LICENSE?raw",
+      "../../resources/licenses/dom-serializer/LICENSE?raw",
+      "../../resources/licenses/domelementtype/LICENSE?raw",
+      "../../resources/licenses/domhandler/LICENSE?raw",
+      "../../resources/licenses/domutils/LICENSE?raw",
+      "../../resources/licenses/electron/LICENSE?raw",
+      "../../resources/licenses/entities/LICENSE?raw",
+      "../../resources/licenses/es5-ext/LICENSE?raw",
+      "../../resources/licenses/es6-iterator/LICENSE?raw",
+      "../../resources/licenses/es6-symbol/LICENSE?raw",
+      "../../resources/licenses/esniff/LICENSE?raw",
+      "../../resources/licenses/event-emitter/LICENSE?raw",
+      "../../resources/licenses/ext/LICENSE?raw",
+      "../../resources/licenses/hls.js/LICENSE?raw",
+      "../../resources/licenses/html-escaper/LICENSE.txt?raw",
+      "../../resources/licenses/htmlparser2/LICENSE?raw",
+      "../../resources/licenses/linkedom/LICENSE?raw",
+      "../../resources/licenses/next-tick/LICENSE?raw",
+      "../../resources/licenses/nth-check/LICENSE?raw",
+      "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw",
+      "../../resources/licenses/react-dom/LICENSE?raw",
+      "../../resources/licenses/react/LICENSE?raw",
+      "../../resources/licenses/regenerator-runtime/LICENSE?raw",
+      "../../resources/licenses/reselect/LICENSE?raw",
+      "../../resources/licenses/resize-observer-polyfill/LICENSE?raw",
+      "../../resources/licenses/scheduler/LICENSE?raw",
+      "../../resources/licenses/systemjs/LICENSE?raw",
+      "../../resources/licenses/type/LICENSE?raw",
+      "../../resources/licenses/uhyphen/LICENSE?raw",
+      "../../resources/licenses/use-sync-external-store/LICENSE?raw",
+      "../../THIRD_PARTY_NOTICES.md?raw",
+      "../../resources/dependency-licenses.json",
+      "../../resources/LICENSE-lucide.txt?raw",
+      "../../resources/LICENSE-pinyin-pro.txt?raw",
+      "../../resources/licenses/AGPL-3.0.txt?raw",
+      "../../resources/licenses/Apache-2.0.txt?raw",
+      "../../resources/licenses/android-native.txt?raw",
+      "../../resources/licenses/Brotli-MIT.txt?raw",
+      "../../resources/licenses/MPL-2.0.txt?raw",
+      "../../resources/licenses/OkHttp-Public-Suffix-NOTICE.txt?raw",
+      "../../resources/licenses/jsoup-MIT.txt?raw",
+      "../../resources/licenses/SLF4J-MIT.txt?raw",
+      "_Player-CJMg8GOD.js",
+      "_Player-CJMg8GOD.js"
+    ],
+    "assets": [
+      "assets/logo-mark-BHCvyW2z.svg",
+      "assets/sprite-DEfArrkq.svg"
+    ]
+  },
+  "_App-legacy-CKydZcvP.js": {
+    "file": "assets/App-legacy-CKydZcvP.js",
+    "name": "App",
+    "isDynamicEntry": true,
+    "imports": [
+      "index-legacy.html",
+      "_index-legacy-B-tTjz2Z.js",
+      "_index-legacy-Bl1BhYw4.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_rules-legacy-DgwTFABz.js",
+      "_index-legacy-FJVaYrOZ.js",
+      "_drpy-script-legacy-B3Jvm3VY.js"
+    ],
+    "dynamicImports": [
+      "../../resources/licenses/_babel_runtime/LICENSE?raw-legacy",
+      "../../resources/licenses/_base-ui_react/LICENSE?raw-legacy",
+      "../../resources/licenses/_base-ui_utils/LICENSE?raw-legacy",
+      "../../resources/licenses/_floating-ui_core/LICENSE?raw-legacy",
+      "../../resources/licenses/_floating-ui_dom/LICENSE?raw-legacy",
+      "../../resources/licenses/_floating-ui_react-dom/LICENSE?raw-legacy",
+      "../../resources/licenses/_floating-ui_utils/LICENSE?raw-legacy",
+      "../../resources/licenses/_fontsource-variable_inter/LICENSE?raw-legacy",
+      "../../resources/licenses/_fontsource-variable_noto-sans-sc/LICENSE?raw-legacy",
+      "../../resources/licenses/_jitl_quickjs-ffi-types/LICENSE?raw-legacy",
+      "../../resources/licenses/_jitl_quickjs-wasmfile-release-asyncify/LICENSE?raw-legacy",
+      "../../resources/licenses/_jitl_quickjs-wasmfile-release-sync/LICENSE?raw-legacy",
+      "../../resources/licenses/_types_react/LICENSE?raw-legacy",
+      "../../resources/licenses/_xmldom_xmldom/LICENSE?raw-legacy",
+      "../../resources/licenses/abortcontroller-polyfill/LICENSE?raw-legacy",
+      "../../resources/licenses/boolbase/LICENSE?raw-legacy",
+      "../../resources/licenses/core-js/LICENSE?raw-legacy",
+      "../../resources/licenses/crypto-js/LICENSE?raw-legacy",
+      "../../resources/licenses/css-select/LICENSE?raw-legacy",
+      "../../resources/licenses/css-what/LICENSE?raw-legacy",
+      "../../resources/licenses/cssomnom/LICENSE?raw-legacy",
+      "../../resources/licenses/csstype/LICENSE?raw-legacy",
+      "../../resources/licenses/d/LICENSE?raw-legacy",
+      "../../resources/licenses/danmu.js/LICENSE?raw-legacy",
+      "../../resources/licenses/dom-serializer/LICENSE?raw-legacy",
+      "../../resources/licenses/domelementtype/LICENSE?raw-legacy",
+      "../../resources/licenses/domhandler/LICENSE?raw-legacy",
+      "../../resources/licenses/domutils/LICENSE?raw-legacy",
+      "../../resources/licenses/electron/LICENSE?raw-legacy",
+      "../../resources/licenses/entities/LICENSE?raw-legacy",
+      "../../resources/licenses/es5-ext/LICENSE?raw-legacy",
+      "../../resources/licenses/es6-iterator/LICENSE?raw-legacy",
+      "../../resources/licenses/es6-symbol/LICENSE?raw-legacy",
+      "../../resources/licenses/esniff/LICENSE?raw-legacy",
+      "../../resources/licenses/event-emitter/LICENSE?raw-legacy",
+      "../../resources/licenses/ext/LICENSE?raw-legacy",
+      "../../resources/licenses/hls.js/LICENSE?raw-legacy",
+      "../../resources/licenses/html-escaper/LICENSE-legacy.txt?raw",
+      "../../resources/licenses/htmlparser2/LICENSE?raw-legacy",
+      "../../resources/licenses/linkedom/LICENSE?raw-legacy",
+      "../../resources/licenses/next-tick/LICENSE?raw-legacy",
+      "../../resources/licenses/nth-check/LICENSE?raw-legacy",
+      "../../resources/licenses/quickjs-emscripten-core/LICENSE?raw-legacy",
+      "../../resources/licenses/react-dom/LICENSE?raw-legacy",
+      "../../resources/licenses/react/LICENSE?raw-legacy",
+      "../../resources/licenses/regenerator-runtime/LICENSE?raw-legacy",
+      "../../resources/licenses/reselect/LICENSE?raw-legacy",
+      "../../resources/licenses/resize-observer-polyfill/LICENSE?raw-legacy",
+      "../../resources/licenses/scheduler/LICENSE?raw-legacy",
+      "../../resources/licenses/systemjs/LICENSE?raw-legacy",
+      "../../resources/licenses/type/LICENSE?raw-legacy",
+      "../../resources/licenses/uhyphen/LICENSE?raw-legacy",
+      "../../resources/licenses/use-sync-external-store/LICENSE?raw-legacy",
+      "../../THIRD_PARTY_NOTICES-legacy.md?raw",
+      "../../resources/dependency-licenses-legacy.json",
+      "../../resources/LICENSE-lucide-legacy.txt?raw",
+      "../../resources/LICENSE-pinyin-pro-legacy.txt?raw",
+      "../../resources/licenses/AGPL-3.0-legacy.txt?raw",
+      "../../resources/licenses/Apache-2.0-legacy.txt?raw",
+      "../../resources/licenses/android-native-legacy.txt?raw",
+      "../../resources/licenses/Brotli-MIT-legacy.txt?raw",
+      "../../resources/licenses/MPL-2.0-legacy.txt?raw",
+      "../../resources/licenses/OkHttp-Public-Suffix-NOTICE-legacy.txt?raw",
+      "../../resources/licenses/jsoup-MIT-legacy.txt?raw",
+      "../../resources/licenses/SLF4J-MIT-legacy.txt?raw",
+      "_Player-legacy-Dg9gGbGG.js",
+      "_Player-legacy-Dg9gGbGG.js"
+    ],
+    "assets": [
+      "assets/logo-mark-BHCvyW2z.svg",
+      "assets/sprite-DEfArrkq.svg"
+    ]
+  },
+  "_Player-CJMg8GOD.js": {
+    "file": "assets/Player-CJMg8GOD.js",
+    "name": "Player",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_App-DfN2w3Os.js",
+      "_index-BTdbaYDe.js",
+      "_hash-CzKd-X9J.js",
+      "_rules-DAligSK2.js",
+      "_playback-metrics-CIkCay58.js",
+      "_alignment-Bq9P2zeJ.js"
+    ],
+    "dynamicImports": [
+      "../renderer/MobileDanmuOverlay.tsx",
+      "../../node_modules/hls.js/dist/hls.mjs",
+      "../../node_modules/hls.js/dist/hls.mjs"
+    ]
+  },
+  "_Player-legacy-Dg9gGbGG.js": {
+    "file": "assets/Player-legacy-Dg9gGbGG.js",
+    "name": "Player",
+    "isDynamicEntry": true,
+    "imports": [
+      "index-legacy.html",
+      "_App-legacy-CKydZcvP.js",
+      "_index-legacy-B-tTjz2Z.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_rules-legacy-DgwTFABz.js",
+      "_playback-metrics-legacy-JZRLob0H.js",
+      "_alignment-legacy-C6CUeOrj.js"
+    ],
+    "dynamicImports": [
+      "../renderer/MobileDanmuOverlay-legacy.tsx",
+      "../../node_modules/hls.js/dist/hls-legacy.mjs",
+      "../../node_modules/hls.js/dist/hls-legacy.mjs"
+    ]
+  },
+  "__commonjsHelpers-BvkkSqj2.js": {
+    "file": "assets/_commonjsHelpers-BvkkSqj2.js",
+    "name": "_commonjsHelpers"
+  },
+  "__commonjsHelpers-legacy-Caq0jNML.js": {
+    "file": "assets/_commonjsHelpers-legacy-Caq0jNML.js",
+    "name": "_commonjsHelpers"
+  },
+  "_alignment-Bq9P2zeJ.js": {
+    "file": "assets/alignment-Bq9P2zeJ.js",
+    "name": "alignment"
+  },
+  "_alignment-legacy-C6CUeOrj.js": {
+    "file": "assets/alignment-legacy-C6CUeOrj.js",
+    "name": "alignment"
+  },
+  "_bridge-CHgAlPJj.js": {
+    "file": "assets/bridge-CHgAlPJj.js",
+    "name": "bridge",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_hash-CzKd-X9J.js",
+      "_playback-metrics-CIkCay58.js"
+    ],
+    "dynamicImports": [
+      "_custom-routes-DlW43iur.js",
+      "drpy-routes.ts",
+      "playback.ts",
+      "../main/danmu/service.ts"
+    ]
+  },
+  "_bridge-legacy-oITC9LbQ.js": {
+    "file": "assets/bridge-legacy-oITC9LbQ.js",
+    "name": "bridge",
+    "isDynamicEntry": true,
+    "imports": [
+      "index-legacy.html",
+      "_hash-legacy-BhLfDBgq.js",
+      "_playback-metrics-legacy-JZRLob0H.js"
+    ],
+    "dynamicImports": [
+      "_custom-routes-legacy-Ceac1OWs.js",
+      "drpy-routes-legacy.ts",
+      "playback-legacy.ts",
+      "../main/danmu/service-legacy.ts"
+    ]
+  },
+  "_client-NDMrWSD_.js": {
+    "file": "assets/client-NDMrWSD_.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "__commonjsHelpers-BvkkSqj2.js",
+      "_index-BUW9V29z.js",
+      "_index-BtIQMdgs.js"
+    ]
+  },
+  "_client-legacy-BodjpmQs.js": {
+    "file": "assets/client-legacy-BodjpmQs.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "_index-legacy-FJVaYrOZ.js",
+      "_index-legacy-Bl1BhYw4.js"
+    ]
+  },
+  "_custom-routes-DlW43iur.js": {
+    "file": "assets/custom-routes-DlW43iur.js",
+    "name": "custom-routes",
+    "isDynamicEntry": true,
+    "imports": [
+      "_hash-CzKd-X9J.js",
+      "index.html",
+      "_bridge-CHgAlPJj.js"
+    ],
+    "dynamicImports": [
+      "_index-BQBBnB55.js",
+      "_js-spider-BxR7x8rn.js",
+      "tvbox-page.ts"
+    ]
+  },
+  "_custom-routes-legacy-Ceac1OWs.js": {
+    "file": "assets/custom-routes-legacy-Ceac1OWs.js",
+    "name": "custom-routes",
+    "isDynamicEntry": true,
+    "imports": [
+      "_hash-legacy-BhLfDBgq.js",
+      "index-legacy.html",
+      "_bridge-legacy-oITC9LbQ.js"
+    ],
+    "dynamicImports": [
+      "_index-legacy-CRxQ6nTh.js",
+      "_js-spider-legacy-CvL8eRPb.js",
+      "tvbox-page-legacy.ts"
+    ]
+  },
+  "_drpy-script-ChXQTntr.js": {
+    "file": "assets/drpy-script-ChXQTntr.js",
+    "name": "drpy-script"
+  },
+  "_drpy-script-legacy-B3Jvm3VY.js": {
+    "file": "assets/drpy-script-legacy-B3Jvm3VY.js",
+    "name": "drpy-script"
+  },
+  "_hash-CzKd-X9J.js": {
+    "file": "assets/hash-CzKd-X9J.js",
+    "name": "hash"
+  },
+  "_hash-legacy-BhLfDBgq.js": {
+    "file": "assets/hash-legacy-BhLfDBgq.js",
+    "name": "hash"
+  },
+  "_index-BQBBnB55.js": {
+    "file": "assets/index-BQBBnB55.js",
+    "name": "index",
+    "isDynamicEntry": true
+  },
+  "_index-BTdbaYDe.js": {
+    "file": "assets/index-BTdbaYDe.js",
+    "name": "index",
+    "isDynamicEntry": true,
+    "imports": [
+      "__commonjsHelpers-BvkkSqj2.js",
+      "_index-BUW9V29z.js"
+    ]
+  },
+  "_index-BUW9V29z.js": {
+    "file": "assets/index-BUW9V29z.js",
+    "name": "index"
+  },
+  "_index-BtIQMdgs.js": {
+    "file": "assets/index-BtIQMdgs.js",
+    "name": "index",
+    "imports": [
+      "_index-BUW9V29z.js"
+    ]
+  },
+  "_index-D32G0C3j.js": {
+    "file": "assets/index-D32G0C3j.js",
+    "name": "index",
+    "imports": [
+      "__commonjsHelpers-BvkkSqj2.js"
+    ]
+  },
+  "_index-legacy-B-tTjz2Z.js": {
+    "file": "assets/index-legacy-B-tTjz2Z.js",
+    "name": "index",
+    "isDynamicEntry": true,
+    "imports": [
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "_index-legacy-FJVaYrOZ.js"
+    ]
+  },
+  "_index-legacy-Bl1BhYw4.js": {
+    "file": "assets/index-legacy-Bl1BhYw4.js",
+    "name": "index",
+    "imports": [
+      "_index-legacy-FJVaYrOZ.js"
+    ]
+  },
+  "_index-legacy-CRxQ6nTh.js": {
+    "file": "assets/index-legacy-CRxQ6nTh.js",
+    "name": "index",
+    "isDynamicEntry": true
+  },
+  "_index-legacy-DtoC31Xs.js": {
+    "file": "assets/index-legacy-DtoC31Xs.js",
+    "name": "index",
+    "imports": [
+      "__commonjsHelpers-legacy-Caq0jNML.js"
+    ]
+  },
+  "_index-legacy-FJVaYrOZ.js": {
+    "file": "assets/index-legacy-FJVaYrOZ.js",
+    "name": "index"
+  },
+  "_js-spider-BxR7x8rn.js": {
+    "file": "assets/js-spider-BxR7x8rn.js",
+    "name": "js-spider",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_bridge-CHgAlPJj.js",
+      "_local-spiders-C5CVE83b.js",
+      "_index-D32G0C3j.js",
+      "_custom-routes-DlW43iur.js"
+    ],
+    "dynamicImports": [
+      "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs",
+      "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi.mjs",
+      "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser.mjs"
+    ],
+    "assets": [
+      "assets/emscripten-module-B1g2L2eS.wasm"
+    ]
+  },
+  "_js-spider-legacy-CvL8eRPb.js": {
+    "file": "assets/js-spider-legacy-CvL8eRPb.js",
+    "name": "js-spider",
+    "isDynamicEntry": true,
+    "imports": [
+      "index-legacy.html",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_local-spiders-legacy-C5aGliEZ.js",
+      "_index-legacy-DtoC31Xs.js",
+      "_custom-routes-legacy-Ceac1OWs.js"
+    ],
+    "dynamicImports": [
+      "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs",
+      "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi-legacy.mjs",
+      "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.browser-legacy.mjs"
+    ],
+    "assets": [
+      "assets/emscripten-module-B1g2L2eS.wasm"
+    ]
+  },
+  "_local-spiders-C5CVE83b.js": {
+    "file": "assets/local-spiders-C5CVE83b.js",
+    "name": "local-spiders",
+    "imports": [
+      "_hash-CzKd-X9J.js"
+    ]
+  },
+  "_local-spiders-legacy-C5aGliEZ.js": {
+    "file": "assets/local-spiders-legacy-C5aGliEZ.js",
+    "name": "local-spiders",
+    "imports": [
+      "_hash-legacy-BhLfDBgq.js"
+    ]
+  },
+  "_playback-metrics-CIkCay58.js": {
+    "file": "assets/playback-metrics-CIkCay58.js",
+    "name": "playback-metrics"
+  },
+  "_playback-metrics-legacy-JZRLob0H.js": {
+    "file": "assets/playback-metrics-legacy-JZRLob0H.js",
+    "name": "playback-metrics"
+  },
+  "_rules-DAligSK2.js": {
+    "file": "assets/rules-DAligSK2.js",
+    "name": "rules",
+    "imports": [
+      "_hash-CzKd-X9J.js"
+    ]
+  },
+  "_rules-legacy-DgwTFABz.js": {
+    "file": "assets/rules-legacy-DgwTFABz.js",
+    "name": "rules",
+    "imports": [
+      "_hash-legacy-BhLfDBgq.js"
+    ]
+  },
+  "_source-rules-Bk5G5YZb.js": {
+    "file": "assets/source-rules-Bk5G5YZb.js",
+    "name": "source-rules",
+    "imports": [
+      "_hash-CzKd-X9J.js",
+      "_custom-routes-DlW43iur.js",
+      "_bridge-CHgAlPJj.js"
+    ]
+  },
+  "_source-rules-legacy-Du0kx3ff.js": {
+    "file": "assets/source-rules-legacy-Du0kx3ff.js",
+    "name": "source-rules",
+    "imports": [
+      "_hash-legacy-BhLfDBgq.js",
+      "_custom-routes-legacy-Ceac1OWs.js",
+      "_bridge-legacy-oITC9LbQ.js"
+    ]
+  },
+  "drpy-routes-legacy.ts": {
+    "file": "assets/drpy-routes-legacy-TsMVEhw_.js",
+    "name": "drpy-routes",
+    "src": "drpy-routes-legacy.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_source-rules-legacy-Du0kx3ff.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_custom-routes-legacy-Ceac1OWs.js",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_drpy-script-legacy-B3Jvm3VY.js",
+      "index-legacy.html",
+      "_playback-metrics-legacy-JZRLob0H.js"
+    ]
+  },
+  "drpy-routes.ts": {
+    "file": "assets/drpy-routes-5L9b4bKS.js",
+    "name": "drpy-routes",
+    "src": "drpy-routes.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_source-rules-Bk5G5YZb.js",
+      "_hash-CzKd-X9J.js",
+      "_custom-routes-DlW43iur.js",
+      "_bridge-CHgAlPJj.js",
+      "_drpy-script-ChXQTntr.js",
+      "index.html",
+      "_playback-metrics-CIkCay58.js"
+    ]
+  },
+  "index-legacy.html": {
+    "file": "assets/index-legacy-DlbK6-Kg.js",
+    "name": "index",
+    "src": "index-legacy.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es-legacy.js",
+      "_index-legacy-B-tTjz2Z.js",
+      "_client-legacy-BodjpmQs.js",
+      "_App-legacy-CKydZcvP.js",
+      "_bridge-legacy-oITC9LbQ.js"
+    ],
+    "assets": [
+      "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+      "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-CyTSajSr.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es.js",
+      "_index-BTdbaYDe.js",
+      "_client-NDMrWSD_.js",
+      "_App-DfN2w3Os.js",
+      "_bridge-CHgAlPJj.js"
+    ],
+    "css": [
+      "assets/index-CDDKTv-M.css"
+    ],
+    "assets": [
+      "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+      "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "assets/inter-latin-wght-normal-Dx4kXJAl.woff2"
+    ]
+  },
+  "playback-legacy.ts": {
+    "file": "assets/playback-legacy-CBlpjiWM.js",
+    "name": "playback",
+    "src": "playback-legacy.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rules-legacy-DgwTFABz.js",
+      "_hash-legacy-BhLfDBgq.js",
+      "_custom-routes-legacy-Ceac1OWs.js",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_source-rules-legacy-Du0kx3ff.js",
+      "_alignment-legacy-C6CUeOrj.js",
+      "_local-spiders-legacy-C5aGliEZ.js",
+      "_playback-metrics-legacy-JZRLob0H.js",
+      "index-legacy.html"
+    ]
+  },
+  "playback.ts": {
+    "file": "assets/playback-BjbDwt4Y.js",
+    "name": "playback",
+    "src": "playback.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rules-DAligSK2.js",
+      "_hash-CzKd-X9J.js",
+      "_custom-routes-DlW43iur.js",
+      "_bridge-CHgAlPJj.js",
+      "_source-rules-Bk5G5YZb.js",
+      "_alignment-Bq9P2zeJ.js",
+      "_local-spiders-C5CVE83b.js",
+      "_playback-metrics-CIkCay58.js",
+      "index.html"
+    ]
+  },
+  "tvbox-page-legacy.ts": {
+    "file": "assets/tvbox-page-legacy-riremcUu.js",
+    "name": "tvbox-page",
+    "src": "tvbox-page-legacy.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-legacy-DtoC31Xs.js",
+      "_bridge-legacy-oITC9LbQ.js",
+      "_custom-routes-legacy-Ceac1OWs.js",
+      "__commonjsHelpers-legacy-Caq0jNML.js",
+      "index-legacy.html",
+      "_hash-legacy-BhLfDBgq.js",
+      "_playback-metrics-legacy-JZRLob0H.js"
+    ]
+  },
+  "tvbox-page.ts": {
+    "file": "assets/tvbox-page-Dd8cuaqJ.js",
+    "name": "tvbox-page",
+    "src": "tvbox-page.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-D32G0C3j.js",
+      "_bridge-CHgAlPJj.js",
+      "_custom-routes-DlW43iur.js",
+      "__commonjsHelpers-BvkkSqj2.js",
+      "index.html",
+      "_hash-CzKd-X9J.js",
+      "_playback-metrics-CIkCay58.js"
+    ]
+  }
+}

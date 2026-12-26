@@ -1,0 +1,1 @@
+System.register([],function(t,i){"use strict";return{execute:function(){t("default","Note that publicsuffixes.gz is compiled from The Public Suffix List:\nhttps://publicsuffix.org/list/public_suffix_list.dat\n\nIt is subject to the terms of the Mozilla Public License, v. 2.0:\nhttps://mozilla.org/MPL/2.0/\n")}}});

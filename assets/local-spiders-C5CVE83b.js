@@ -1,0 +1,1 @@
+import{e as r}from"./hash-CzKd-X9J.js";const i=2e4;function n(e){if(e instanceof Error){if(e.message.includes("站点请求失败（HTTP 403）"))return r.drpyAccessDenied;if(e.message.includes("drpy 二级没有返回影片信息"))return r.drpyMissingDetail}}class o extends Error{constructor(){super(r.episodeLoginRequired)}}export{o as E,i as J,n as d};
