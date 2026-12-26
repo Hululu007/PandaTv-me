@@ -4,19 +4,52 @@ import { wbiSign } from '../src/renderer/music/bilibili'
 import { MUSIC_SOURCES, findSource, sourceAvailable } from '../src/renderer/music/index'
 import { computeGdSign, gdTimeSyncedAt } from '../src/renderer/music/gd'
 import { md5Hex } from '../src/shared/hash'
+import { parseAudiusTracks } from '../src/renderer/music/audius'
+import { parseItunesTracks } from '../src/renderer/music/itunes'
 
 describe('Music Lab 音源', () => {
-  it('注册了 GD 音乐台、B 站音乐与酷我（开源音源）', () => {
+  it('注册了 GD 音乐台、B 站音乐、酷我（开源音源）以及 Audius / iTunes 稳定源', () => {
     const ids = MUSIC_SOURCES.map(source => source.id)
-    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo']))
+    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo', 'audius', 'itunes']))
     expect(findSource('bilibili').provider).toBe('bilibili')
+    expect(findSource('audius').provider).toBe('audius')
+    expect(findSource('itunes').provider).toBe('itunes')
     expect(findSource('missing').id).toBe(MUSIC_SOURCES[0]!.id)
   })
 
-  it('没有本地代理时禁用依赖代理的音源', () => {
+  it('没有本地代理时禁用依赖代理的音源，Audius 网页版仍可用', () => {
     expect(sourceAvailable(findSource('gd-netease'))).toBe(true)
     expect(sourceAvailable(findSource('bilibili'))).toBe(false)
     expect(sourceAvailable(findSource('kuwo'))).toBe(false)
+    expect(sourceAvailable(findSource('itunes'))).toBe(false)
+    expect(sourceAvailable(findSource('audius'))).toBe(true)
+  })
+})
+
+describe('Audius / iTunes 结果解析', () => {
+  it('Audius：取艺名、封面、时长并生成 audius: 键', () => {
+    const text = JSON.stringify({ data: [
+      { id: 'yd39P', title: '斷了的弦', duration: 298, genre: 'Pop', artwork: { '480x480': 'https://cdn.example/a.jpg' }, user: { name: 'Jay' } },
+      { id: '', title: '无 id 跳过' },
+    ] })
+    expect(parseAudiusTracks(text)).toEqual([
+      { key: 'audius:yd39P', provider: 'audius', source: 'audius', id: 'yd39P', title: '斷了的弦', artists: ['Jay'], album: 'Pop', duration: 298, pic: 'https://cdn.example/a.jpg' },
+    ])
+    expect(parseAudiusTracks('{"data":null}')).toEqual([])
+    expect(() => parseAudiusTracks('<html>')).toThrow()
+  })
+
+  it('iTunes：只保留带试听片段的单曲，封面升到 300', () => {
+    const text = JSON.stringify({ results: [
+      { kind: 'song', trackId: 1, trackName: '屋頂', artistName: '温岚 & 周杰伦', collectionName: '爱回温', trackTimeMillis: 319040,
+        previewUrl: 'https://audio-ssl.itunes.apple.com/x.m4a', artworkUrl100: 'https://is1.mzstatic.com/a/100x100bb.jpg' },
+      { kind: 'music-video', trackId: 2, trackName: '没有试听的 MV', previewUrl: '' },
+    ] })
+    expect(parseItunesTracks(text)).toEqual([
+      { key: 'itunes:1', provider: 'itunes', source: 'itunes', id: '1', title: '屋頂', artists: ['温岚 & 周杰伦'], album: '爱回温', duration: 319,
+        pic: 'https://is1.mzstatic.com/a/300x300bb.jpg' },
+    ])
+    expect(parseItunesTracks('{"results":[]}')).toEqual([])
   })
 })
 

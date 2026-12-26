@@ -3,11 +3,15 @@
 //   1. GD 音乐台（gdstudio，接入自 music-festival-react 的签名协议）：网易云 / TIDAL / JOOX / Apple Music / YouTube Music / Embeat
 //   2. B 站音乐（bilibili wbi 搜索 + dash 音频流；接口用法参考 bilibili-API-collect / LX Music）
 //   3. 酷我音乐（Listen1 / LX Music 长期使用的公开接口）
+//   4. Audius（开源去中心化音乐平台公开 API，全曲，带 CORS）
+//   5. iTunes 试听（Apple 官方 Search API，30 秒试听片段，最稳兜底）
 import { BILIBILI_AUDIO_HEADERS, bilibiliResolve, bilibiliSearch } from './bilibili'
 import { gdCover, gdResolve, gdSearch } from './gd'
 import { hasMusicProxy, musicFetch, MUSIC_UA } from './http'
 export { hasMusicProxy }
 import { kuwoResolve, kuwoSearch } from './kuwo'
+import { audiusResolve, audiusSearch } from './audius'
+import { itunesResolve, itunesSearch } from './itunes'
 import type { MusicQuality, MusicSourceOption, MusicTrack } from './types'
 
 export type { MusicQuality, MusicSourceOption, MusicTrack }
@@ -21,6 +25,8 @@ export const MUSIC_SOURCES: MusicSourceOption[] = [
   { id: 'gd-embeat', label: 'Embeat', short: 'Embeat', provider: 'gd', qualities: ['128', '192', '320'] },
   { id: 'bilibili', label: 'B 站音乐', short: 'B 站', provider: 'bilibili', needsProxy: true },
   { id: 'kuwo', label: '酷我音乐', short: '酷我', provider: 'kuwo', qualities: ['128', '192', '320'], needsProxy: true },
+  { id: 'audius', label: 'Audius', short: 'Audius', provider: 'audius' },
+  { id: 'itunes', label: 'iTunes 试听', short: 'iTunes', provider: 'itunes', needsProxy: true },
 ]
 
 export function findSource(id: string): MusicSourceOption {
@@ -38,12 +44,16 @@ export async function searchMusic(sourceId: string, keyword: string, page = 1): 
   if (!word) return []
   if (source.provider === 'gd') return gdSearch(source.id.replace(/^gd-/, ''), word, page)
   if (source.provider === 'bilibili') return bilibiliSearch(word, page)
+  if (source.provider === 'audius') return audiusSearch(word, page)
+  if (source.provider === 'itunes') return page > 1 ? [] : itunesSearch(word)
   return kuwoSearch(word, page)
 }
 
 export async function resolveMusic(track: MusicTrack, quality: MusicQuality | string = '320'): Promise<{ url: string; quality: string }> {
   if (track.provider === 'gd') return gdResolve(track.source, track.id, quality)
   if (track.provider === 'bilibili') return bilibiliResolve(track.id)
+  if (track.provider === 'audius') return audiusResolve(track.id)
+  if (track.provider === 'itunes') return itunesResolve(track.id)
   return kuwoResolve(track.id, quality)
 }
 

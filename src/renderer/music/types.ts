@@ -1,5 +1,5 @@
 /** Music Lab 的统一曲目模型：搜索结果是它，播放与队列也都是它。 */
-export type MusicProviderKind = 'gd' | 'bilibili' | 'kuwo'
+export type MusicProviderKind = 'gd' | 'bilibili' | 'kuwo' | 'audius' | 'itunes'
 
 export type MusicTrack = {
   /** 全局唯一的曲目键：`${provider}:${source}:${id}` */

@@ -9,16 +9,19 @@
 | 网易云音乐 / TIDAL / JOOX / Apple Music / YouTube Music / Embeat | GD 音乐台（`music.gdstudio.org`）签名接口：`s = crc32(rawurlencode(value))`，沿用音乐汇（music-festival-react）的 `vendor/gd-crc32.min.js` 与客户端版本 `2026.11.22`；限流 10 秒 4 次 / 5 分钟 45 次 | 否（渲染层/主进程直接请求） |
 | B 站音乐 | bilibili wbi 签名搜索（`x/web-interface/wbi/search/type`）→ `x/web-interface/view` 取 cid → `x/player/playurl?fnval=16` 取 dash 音频流（30280/30232/30216），需要 `buvid3/buvid4` Cookie 与 Referer | 是 |
 | 酷我音乐 | Listen1（MIT）与洛雪音乐（LX Music，Apache-2.0）长期使用的公开接口：`search.kuwo.cn/r.s` 搜索（单引号 JS 字面量，`parseKuwoAbslist` 容错解析）+ `antiserver.kuwo.cn/anti.s` 取直链 | 是 |
+| Audius | 开源去中心化音乐平台公开 API（`api.audius.co/v1`，`app_name=PandaTV`，无需 key）：`tracks/search` 搜索 + `tracks/{id}/stream` 流地址（302 到内容节点，mp3 全曲）；搜索与音频链路都带 `Access-Control-Allow-Origin: *` | 否 |
+| iTunes 试听 | Apple 官方 Search API（`itunes.apple.com/search?media=music&entity=song` + `lookup?id=`），返回 30 秒试听片段 `previewUrl`（AAC）；搜索带 CORS，但试听音频域名不带 CORS 头 | 是 |
 
 说明：
 
 - GD 音乐台 2026-12 起下线的上游（kugou / migu / deezer / spotify / ximalaya / tencent / kuwo / qobuz / bilibili）没有再接入；酷我与 B 站改由各自公开接口提供。
-- 独立网页版没有本地代理，B 站与酷我会自动禁用（接口不带 CORS 头）；GD 音乐台走浏览器直连可用。
+- 独立网页版没有本地代理，B 站、酷我与 iTunes 试听会自动禁用（接口不带 CORS 头）；GD 音乐台与 Audius 走浏览器直连可用。
+- 音乐源选型原则：优先官方 / 公开且免 key 的接口。实测酷狗（playInfo 空 url）、咪咕（跳 H5）、QQ（500）、网易云 outer（404 付费）均不可用，未接入；Deezer 公开搜索在测试环境无响应，未接入。
 - B 站 CDN 校验 Referer、桌面渲染层有 CSP、部分 CDN 不返回 CORS 头，所以音频统一「取字节 → Blob URL → `<audio>`」播放。
 
 ## 代码位置
 
-- `src/renderer/music/`：`gd.ts`（签名与 GD 接口）、`bilibili.ts`（wbi + dash）、`kuwo.ts`、`http.ts`（代理/直连切换）、`index.ts`（音源注册与调度）、`MusicLabPage.tsx`（页面）、`styles/music.css`。
+- `src/renderer/music/`：`gd.ts`（签名与 GD 接口）、`bilibili.ts`（wbi + dash）、`kuwo.ts`、`audius.ts`、`itunes.ts`、`http.ts`（代理/直连切换）、`index.ts`（音源注册与调度）、`MusicLabPage.tsx`（页面）、`styles/music.css`。
 - `src/main/music-fetch.ts` + `ipc.ts` 的 `music.fetch`：桌面端受限 HTTP 通道（仅 https、屏蔽环回/内网、请求头白名单、48MB 上限；GD 域名走 `net.fetch` 以通过 Cloudflare 校验）。
 - `src/mobile/bridge.ts` 的 `music.fetch`：移动端复用回环代理的 `proxyFetch`；无 token（纯网页）时回退浏览器直连。
 - `tests/music-lab.test.ts`：音源注册、酷我解析、wbi 签名、GD 签名。
