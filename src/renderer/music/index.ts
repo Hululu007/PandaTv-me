@@ -1,0 +1,69 @@
+// Music Lab 的曲库调度：把「音源 → 搜索 → 取播放地址 → 取音频字节」串起来。
+// 音源：
+//   1. GD 音乐台（gdstudio，接入自 music-festival-react 的签名协议）：网易云 / TIDAL / JOOX / Apple Music / YouTube Music / Embeat
+//   2. B 站音乐（bilibili wbi 搜索 + dash 音频流；接口用法参考 bilibili-API-collect / LX Music）
+//   3. 酷我音乐（Listen1 / LX Music 长期使用的公开接口）
+import { BILIBILI_AUDIO_HEADERS, bilibiliResolve, bilibiliSearch } from './bilibili'
+import { gdCover, gdResolve, gdSearch } from './gd'
+import { hasMusicProxy, musicFetch, MUSIC_UA } from './http'
+export { hasMusicProxy }
+import { kuwoResolve, kuwoSearch } from './kuwo'
+import type { MusicQuality, MusicSourceOption, MusicTrack } from './types'
+
+export type { MusicQuality, MusicSourceOption, MusicTrack }
+
+export const MUSIC_SOURCES: MusicSourceOption[] = [
+  { id: 'gd-netease', label: '网易云音乐', short: '网易', provider: 'gd', qualities: ['128', '192', '320', '740', '999'] },
+  { id: 'gd-tidal', label: 'TIDAL', short: 'TIDAL', provider: 'gd', qualities: ['128', '192', '320'] },
+  { id: 'gd-joox', label: 'JOOX', short: 'JOOX', provider: 'gd', qualities: ['128', '192', '320', '740', '999'] },
+  { id: 'gd-apple', label: 'Apple Music', short: 'Apple', provider: 'gd', qualities: ['128', '192', '320'] },
+  { id: 'gd-ytmusic', label: 'YouTube Music', short: 'YTM', provider: 'gd', qualities: ['128', '192'] },
+  { id: 'gd-embeat', label: 'Embeat', short: 'Embeat', provider: 'gd', qualities: ['128', '192', '320'] },
+  { id: 'bilibili', label: 'B 站音乐', short: 'B 站', provider: 'bilibili', needsProxy: true },
+  { id: 'kuwo', label: '酷我音乐', short: '酷我', provider: 'kuwo', qualities: ['128', '192', '320'], needsProxy: true },
+]
+
+export function findSource(id: string): MusicSourceOption {
+  return MUSIC_SOURCES.find(item => item.id === id) ?? MUSIC_SOURCES[0]!
+}
+
+/** 独立网页版没有本地代理时，B 站与酷我不可用（接口不带 CORS 头）。 */
+export function sourceAvailable(source: MusicSourceOption): boolean {
+  return !source.needsProxy || hasMusicProxy()
+}
+
+export async function searchMusic(sourceId: string, keyword: string, page = 1): Promise<MusicTrack[]> {
+  const source = findSource(sourceId)
+  const word = keyword.trim()
+  if (!word) return []
+  if (source.provider === 'gd') return gdSearch(source.id.replace(/^gd-/, ''), word, page)
+  if (source.provider === 'bilibili') return bilibiliSearch(word, page)
+  return kuwoSearch(word, page)
+}
+
+export async function resolveMusic(track: MusicTrack, quality: MusicQuality | string = '320'): Promise<{ url: string; quality: string }> {
+  if (track.provider === 'gd') return gdResolve(track.source, track.id, quality)
+  if (track.provider === 'bilibili') return bilibiliResolve(track.id)
+  return kuwoResolve(track.id, quality)
+}
+
+export async function coverUrl(track: MusicTrack): Promise<string> {
+  if (track.pic?.startsWith('http')) return track.pic
+  if (track.provider === 'gd' && track.pic) return gdCover(track.source, track.pic)
+  return ''
+}
+
+export function audioHeaders(track: MusicTrack): Record<string, string> {
+  if (track.provider === 'bilibili') return { ...BILIBILI_AUDIO_HEADERS }
+  return { 'user-agent': MUSIC_UA }
+}
+
+/**
+ * 取音频字节：统一走内置代理后再用 Blob URL 播放，
+ * 这样 B 站 CDN 的 Referer 校验、Electron 渲染层的 CSP、以及不返回 CORS 头的 CDN 都不成问题。
+ */
+export async function fetchAudio(track: MusicTrack, url: string): Promise<Uint8Array> {
+  const res = await musicFetch({ url, headers: audioHeaders(track), binary: true })
+  if (res.status < 200 || res.status >= 300 || !res.bytes?.length) throw new Error(`音频下载失败（HTTP ${res.status}）`)
+  return res.bytes
+}

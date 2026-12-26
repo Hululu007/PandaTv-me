@@ -10,6 +10,7 @@
 | 更新内置线路 | [DRPY 清单](../resources/drpy/official-routes.json) · [第三方片源清单](../resources/play-sources.json) |
 | 从 KVideo 清单刷新第三方片源 | `node scripts/sync-kvideo-sources.mjs`（`npm run sync:sources`；只收录常规分组，`--check` 仅校验） |
 | 排查起播慢、卡顿或换线失败 | [播放观测与校准](playback-calibration.md) |
+| 使用音乐 Lab（GD 音乐台 / B 站 / 酷我音源，`#/lab/music`） | [音乐 Lab](music-lab.md) |
 | 获取构建产物、配置签名或发布版本 | [CI 与发布](ci-release.md) |
 
 ## 验收记录

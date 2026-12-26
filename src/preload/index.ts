@@ -11,6 +11,7 @@ function subscribe<T>(channel: string, callback: (value: T) => void): () => void
   return () => ipcRenderer.removeListener(channel, listener)
 }
 const bridge: PandaBridge = {
+  music: { fetch: input => call('music.fetch', input) },
   routes: {
     get: () => call('routes.get'),
     builtInSources: () => call('routes.builtInSources'),

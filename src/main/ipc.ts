@@ -20,6 +20,7 @@ import type { AlignEndpoint, DurationSource, ScoredSample } from '../shared/rule
 import { MAX_ROUTE_BYTES, MAX_ROUTE_NAME, type CustomRoutesApi } from '../shared/custom-routes'
 import type { DrpyRoutesApi } from '../shared/drpy-routes'
 import { beginPlaybackMetric, playbackMetrics, type PlaybackStage } from '../shared/playback-metrics'
+import { musicFetch } from './music-fetch'
 
 const types = ['tv', 'movie', 'variety', 'anime', 'doc']
 const danmuPlatforms: DanmuPlatform[] = ['tencent', 'iqiyi', 'youku', 'mango', 'bilibili']
@@ -378,6 +379,7 @@ async function invokeDataImpl(method: string, args: unknown[], services: Service
       services.danmu?.cancel(requestKey)
       return
     }
+    case 'music.fetch': return musicFetch(args[0])
     case 'user.get': return services.user().get()
     case 'user.recovery': return services.recovery?.() ?? invalid()
     case 'user.recover': {

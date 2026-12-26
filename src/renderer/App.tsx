@@ -11,6 +11,7 @@ import { errorText, UiProvider, useNotify, useRemote, UserProvider, useUser, use
 import { back, go, handleBack, onRouteLeave, searchPath, searchTerm, submitSearch, useBackHandler, useRoute } from './router'
 import { pageMemory, pageMemoryKey } from './page-memory'
 import { ChannelPage, DetailPage, HomePage, LibraryPage, mediaTypes, PersonPage, MobileWatchPage, RecoveryPage, SearchPage, SettingsPage } from './pages'
+import { MusicLabPage } from './music/MusicLabPage'
 import { isMobilePlatform, useDeviceLayout, type FormFactor } from './device'
 const Player = lazy(() => import('./Player'))
 
@@ -182,7 +183,7 @@ function isBrowseTab(path: string) {
 }
 
 function isPersonalTab(path: string) {
-  return ['/me', '/me/favorites', '/me/history', '/settings'].includes(path)
+  return ['/me', '/me/favorites', '/me/history', '/settings', '/lab/music'].includes(path)
 }
 
 function Topbar({ path, query, routeKey, scrolled, hidden, formFactor, onSearchOpenChange }: { path: string; query: string; routeKey: string; scrolled: boolean; hidden: boolean; formFactor: FormFactor; onSearchOpenChange(open: boolean): void }) {
@@ -223,7 +224,7 @@ function Topbar({ path, query, routeKey, scrolled, hidden, formFactor, onSearchO
     </header>
   }
   if (formFactor === 'tablet') {
-    const heading = path.startsWith('/me') ? t.nav.me : path === '/settings' ? t.nav.settings : path.startsWith('/person/') ? extra.personWorks : t.search.label
+    const heading = path.startsWith('/me') ? t.nav.me : path === '/settings' ? t.nav.settings : path === '/lab/music' ? extra.navMusic : path.startsWith('/person/') ? extra.personWorks : t.search.label
     return <header className="topbar tablet-topbar" inert={hidden} data-scrolled={dataAttr(scrolled)} data-topbar-hidden={dataAttr(hidden)}>
       <div className="tablet-topbar__row">
         {!isRootTab && <IconButton name="arrow-left" label={t.action.back} onClick={() => back()} />}
@@ -236,7 +237,7 @@ function Topbar({ path, query, routeKey, scrolled, hidden, formFactor, onSearchO
   }
   return <header className="topbar" inert={hidden} data-scrolled={dataAttr(scrolled)} data-topbar-hidden={dataAttr(hidden)}>
     {isRootTab ? <a className="topbar__logo" href="#/" aria-label={t.nav.home}><img src={logo} alt="" /></a> : <IconButton name="arrow-left" label={t.action.back} className="topbar__back" onClick={() => back()} />}
-    <nav className="nav" ref={nav}>{[{ path: '/', label: t.nav.home }, ...mediaTypes.map(type => ({ path: `/channel/${type}`, label: t.nav[type] }))].map(entry => <a className="nav__item" key={entry.path} href={`#${entry.path}`} aria-current={entry.path === path ? 'page' : undefined}>{entry.label}</a>)}<span className="nav__indicator" ref={indicator} /></nav>
+    <nav className="nav" ref={nav}>{[{ path: '/', label: t.nav.home }, ...mediaTypes.map(type => ({ path: `/channel/${type}`, label: t.nav[type] })), { path: '/lab/music', label: extra.navMusic }].map(entry => <a className="nav__item" key={entry.path} href={`#${entry.path}`} aria-current={entry.path === path ? 'page' : undefined}>{entry.label}</a>)}<span className="nav__indicator" ref={indicator} /></nav>
     <div className="topbar__spacer" /><SearchBox {...searchProps} />
     <div className="topbar__actions"><Tip label={t.nav.me}><a className="icon-btn" href="#/me" aria-label={t.nav.me} aria-current={path.startsWith('/me') ? 'page' : undefined}><Icon name="user" /></a></Tip><Tip label={t.nav.settings}><a className="icon-btn" href="#/settings" aria-label={t.nav.settings} aria-current={path === '/settings' ? 'page' : undefined}><Icon name="settings" /></a></Tip></div>
   </header>
@@ -246,6 +247,7 @@ function TabletRail({ path }: { path: string }) {
   const tabs = [
     { href: '#/', label: t.nav.home, icon: 'home' as const, active: path === '/' },
     { href: '#/channel/tv', label: extra.navChannels, icon: 'tv' as const, active: path.startsWith('/channel/') },
+    { href: '#/lab/music', label: extra.navMusic, icon: 'music' as const, active: path === '/lab/music' },
     { href: '#/me', label: t.nav.me, icon: 'user' as const, active: path.startsWith('/me') },
     { href: '#/settings', label: t.nav.settings, icon: 'settings' as const, active: path === '/settings' },
   ]
@@ -256,9 +258,10 @@ function TabletRail({ path }: { path: string }) {
 }
 
 function BottomNav({ path }: { path: string }) {
-  const tabs: Array<{ href: string; label: string; icon: 'home' | 'tv' | 'user' | 'settings'; active: boolean }> = [
+  const tabs: Array<{ href: string; label: string; icon: 'home' | 'tv' | 'music' | 'user' | 'settings'; active: boolean }> = [
     { href: '#/', label: t.nav.home, icon: 'home', active: path === '/' },
     { href: '#/channel/tv', label: extra.navChannels, icon: 'tv', active: path.startsWith('/channel/') },
+    { href: '#/lab/music', label: extra.navMusic, icon: 'music', active: path === '/lab/music' },
     { href: '#/me', label: t.nav.me, icon: 'user', active: path.startsWith('/me') },
     { href: '#/settings', label: t.nav.settings, icon: 'settings', active: path === '/settings' },
   ]
@@ -481,6 +484,7 @@ function AppContent() {
   else if (/^\/person\/\d+$/.test(route.path)) page = <PersonPage id={route.path.slice(8)} key={route.path} />
   else if (route.path === '/search') page = searchQuery ? <SearchPage key={searchQuery} query={searchQuery} /> : <SearchHome />
   else if (['/me', '/me/favorites', '/me/history'].includes(route.path)) page = <LibraryPage historyTab={route.path === '/me/history'} />
+  else if (route.path === '/lab/music') page = <MusicLabPage />
   else if (route.path === '/settings') page = <SettingsPage tablet={formFactor === 'tablet'} />
   else page = <main className="page"><EmptyState text={extra.pageNotFound}><a className="btn" href="#/">{t.nav.home}</a></EmptyState></main>
   const fullStage = (Boolean(playing) || mobileWatch) && user.ready && !user.error

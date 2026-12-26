@@ -1,0 +1,58 @@
+import { describe, expect, it } from 'vitest'
+import { parseKuwoAbslist } from '../src/renderer/music/kuwo'
+import { wbiSign } from '../src/renderer/music/bilibili'
+import { MUSIC_SOURCES, findSource, sourceAvailable } from '../src/renderer/music/index'
+import { computeGdSign, gdTimeSyncedAt } from '../src/renderer/music/gd'
+import { md5Hex } from '../src/shared/hash'
+
+describe('Music Lab 音源', () => {
+  it('注册了 GD 音乐台、B 站音乐与酷我（开源音源）', () => {
+    const ids = MUSIC_SOURCES.map(source => source.id)
+    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo']))
+    expect(findSource('bilibili').provider).toBe('bilibili')
+    expect(findSource('missing').id).toBe(MUSIC_SOURCES[0]!.id)
+  })
+
+  it('没有本地代理时禁用依赖代理的音源', () => {
+    expect(sourceAvailable(findSource('gd-netease'))).toBe(true)
+    expect(sourceAvailable(findSource('bilibili'))).toBe(false)
+    expect(sourceAvailable(findSource('kuwo'))).toBe(false)
+  })
+})
+
+describe('酷我搜索响应解析', () => {
+  it('把单引号 JS 字面量转成对象列表', () => {
+    const text = `{'HIT':'3','abslist':[{'MUSICRID':'MUSIC_51685512','SONGNAME':'晴天&nbsp;(KTV版)','ARTIST':'周杰伦','ALBUM':'叶惠美','DURATION':'269','SUBLIST':[{'a':1}]},{'MUSICRID':'MUSIC_2','SONGNAME':'Don\\'t stop','ARTIST':'A&B','ALBUM':'','DURATION':'0'}],'TOTAL':'3'}`
+    const rows = parseKuwoAbslist(text)
+    expect(rows).toHaveLength(2)
+    expect(rows[0]!.MUSICRID).toBe('MUSIC_51685512')
+    expect(rows[0]!.SUBLIST).toEqual([{ a: 1 }])
+    expect(rows[1]!.SONGNAME).toBe("Don't stop")
+  })
+
+  it('没有 abslist 时返回空数组', () => {
+    expect(parseKuwoAbslist('')).toEqual([])
+    expect(parseKuwoAbslist('{"code":-1}')).toEqual([])
+  })
+})
+
+describe('B 站 wbi 签名', () => {
+  it('按 mixin 重排密钥并拼上 w_rid', () => {
+    const keys = { img: '7cd084941338484aae1ad9425b84077c', sub: '4932caff0ff746eab6f01bf08b70ac45' }
+    const signed = wbiSign({ search_type: 'video', keyword: '晴天', page: '1' }, keys, 1700000000)
+    const [query, rid] = signed.split('&w_rid=')
+    expect(query).toBe('keyword=%E6%99%B4%E5%A4%A9&page=1&search_type=video&wts=1700000000')
+    const raw = keys.img + keys.sub
+    const MIXIN = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5, 49, 33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13, 37, 48, 7, 16, 24, 55, 40, 61, 26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36, 20, 34, 44, 52]
+    const mixin = MIXIN.map(index => raw[index] ?? '').join('').slice(0, 32)
+    expect(rid).toBe(md5Hex(mixin + query))
+  })
+})
+
+describe('GD 音乐台签名', () => {
+  it('用官方 crc32 脚本产出 8 位十六进制签名', () => {
+    const sign = computeGdSign(encodeURIComponent('晴天'))
+    expect(sign).toMatch(/^[0-9A-F]{8}$/)
+    expect(gdTimeSyncedAt()).toBeGreaterThanOrEqual(0)
+  })
+})

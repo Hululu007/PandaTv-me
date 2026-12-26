@@ -266,6 +266,7 @@ export const extra = {
   retryLibraryItem: '重试第 {index} 个条目',
   removeLibraryItem: '移除第 {index} 个条目',
   navChannels: '频道',
+  navMusic: '音乐',
   navRecommend: '推荐',
   bottomNav: '主导航',
   channelSwitcher: '切换频道',

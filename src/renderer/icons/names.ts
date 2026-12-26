@@ -37,6 +37,7 @@ export const iconNames = [
   'lock',
   'minus',
   'more',
+  'music',
   'next',
   'pause',
   'pip',

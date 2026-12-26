@@ -5,7 +5,7 @@ import type { CustomRoutes } from '../shared/custom-routes'
 import type { DrpyRoutes } from '../shared/drpy-routes'
 import { CombinedPlaybackRoutes } from '../shared/playback-routes'
 import { MobileDoubanService } from './douban'
-import { loadNativeConfig, nativeAction } from './native-bridge'
+import { loadNativeConfig, nativeAction, proxyFetch } from './native-bridge'
 import type { MobilePlaybackService } from './playback'
 import { createMobileUpdater } from './updates'
 import { mobileUserStore } from './user-store'
@@ -76,6 +76,23 @@ export async function installMobileBridge(): Promise<PandaBridge> {
 
   const bridge: PandaBridge = {
     cast: mobileCast(cfg),
+    music: {
+      fetch: async input => {
+        const response = await proxyFetch(input.url, {
+          method: input.method === 'POST' ? 'POST' : 'GET',
+          headers: input.headers,
+          body: input.body,
+          binary: input.binary === true,
+          timeoutMs: 20000,
+        })
+        return {
+          status: response.status,
+          headers: response.headers,
+          text: response.text,
+          ...(input.binary ? { bytes: response.bytes } : {}),
+        }
+      },
+    },
     routes: cfg.platform === 'android' ? {
       get: () => withRoutes(routes => routes.get()),
       config: id => withRoutes(routes => routes.config(id)),

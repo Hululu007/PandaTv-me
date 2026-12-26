@@ -65,8 +65,15 @@ export type MobileCast = {
   stop(id: string): Promise<void>
 }
 
+export type MusicFetchRequest = { url: string; method?: 'GET' | 'POST'; headers?: Record<string, string>; body?: string; binary?: boolean }
+export type MusicFetchResponse = { status: number; headers: Record<string, string>; text: string; bytes?: Uint8Array }
+
 export interface PandaBridge {
   cast?: MobileCast
+  /** Music Lab：受限的音乐音源 HTTP 通道（桌面主进程 / 移动端本地代理）。 */
+  music?: {
+    fetch(input: MusicFetchRequest): Promise<MusicFetchResponse>
+  }
   routes: CustomRoutesApi
   drpy: DrpyRoutesApi
   data: Omit<DataSource, 'detail'> & {
