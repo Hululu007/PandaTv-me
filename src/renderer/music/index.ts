@@ -6,6 +6,8 @@
 //   4. Audius（开源去中心化音乐平台公开 API，全曲，带 CORS）
 //   5. iTunes 试听（Apple 官方 Search API，30 秒试听片段，最稳兜底）
 //   6. 酷狗音乐（移植自开源项目 KugouMusic.NET 的搜索 / 取址 / 扫码登录协议；播放需扫码登录）
+//   7. 千千音乐（协议提取自 mytv-android/myMusic 的 QianqianProvider：搜索 + tracklink 直链，无损起）
+//   8. 咪咕音乐（协议提取自 mytv-android/myMusic 的 MiguProvider：搜索 + listen-url，免登录通常只有 PQ）
 import { BILIBILI_AUDIO_HEADERS, bilibiliResolve, bilibiliSearch } from './bilibili'
 import { gdCover, gdResolve, gdSearch } from './gd'
 import { hasMusicProxy, musicFetch, MUSIC_UA } from './http'
@@ -14,6 +16,8 @@ import { kuwoResolve, kuwoSearch } from './kuwo'
 import { audiusResolve, audiusSearch } from './audius'
 import { itunesResolve, itunesSearch } from './itunes'
 import { kugouResolve, kugouSearch } from './kugou'
+import { qianqianResolve, qianqianSearch } from './qianqian'
+import { miguResolve, miguSearch } from './migu'
 import type { MusicQuality, MusicSourceOption, MusicTrack } from './types'
 
 export type { MusicQuality, MusicSourceOption, MusicTrack }
@@ -30,6 +34,8 @@ export const MUSIC_SOURCES: MusicSourceOption[] = [
   { id: 'audius', label: 'Audius', short: 'Audius', provider: 'audius' },
   { id: 'itunes', label: 'iTunes 试听', short: 'iTunes', provider: 'itunes', needsProxy: true },
   { id: 'kugou', label: '酷狗音乐', short: '酷狗', provider: 'kugou', qualities: ['128', '320', '740', '999'], needsProxy: true },
+  { id: 'qianqian', label: '千千音乐', short: '千千', provider: 'qianqian', qualities: ['128', '320', '740'] },
+  { id: 'migu', label: '咪咕音乐', short: '咪咕', provider: 'migu', qualities: ['128', '320', '740'], needsProxy: true },
 ]
 
 export function findSource(id: string): MusicSourceOption {
@@ -50,6 +56,8 @@ export async function searchMusic(sourceId: string, keyword: string, page = 1): 
   if (source.provider === 'audius') return audiusSearch(word, page)
   if (source.provider === 'itunes') return page > 1 ? [] : itunesSearch(word)
   if (source.provider === 'kugou') return kugouSearch(word, page)
+  if (source.provider === 'qianqian') return qianqianSearch(word, page)
+  if (source.provider === 'migu') return miguSearch(word, page)
   return kuwoSearch(word, page)
 }
 
@@ -59,6 +67,8 @@ export async function resolveMusic(track: MusicTrack, quality: MusicQuality | st
   if (track.provider === 'audius') return audiusResolve(track.id)
   if (track.provider === 'itunes') return itunesResolve(track.id)
   if (track.provider === 'kugou') return kugouResolve(track, quality)
+  if (track.provider === 'qianqian') return qianqianResolve(track.id, quality)
+  if (track.provider === 'migu') return miguResolve(track.id, quality)
   return kuwoResolve(track.id, quality)
 }
 

@@ -7,11 +7,13 @@ import { md5Hex } from '../src/shared/hash'
 import { parseAudiusTracks } from '../src/renderer/music/audius'
 import { parseItunesTracks } from '../src/renderer/music/itunes'
 import { kugouSign, parseKugouQrPoll, parseKugouSearch } from '../src/renderer/music/kugou'
+import { parseQianqianSearch, qianqianSign } from '../src/renderer/music/qianqian'
+import { parseMiguSearch } from '../src/renderer/music/migu'
 
 describe('Music Lab 音源', () => {
   it('注册了 GD 音乐台、B 站音乐、酷我（开源音源）以及 Audius / iTunes 稳定源', () => {
     const ids = MUSIC_SOURCES.map(source => source.id)
-    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo', 'audius', 'itunes', 'kugou']))
+    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo', 'audius', 'itunes', 'kugou', 'qianqian', 'migu']))
     expect(findSource('bilibili').provider).toBe('bilibili')
     expect(findSource('audius').provider).toBe('audius')
     expect(findSource('itunes').provider).toBe('itunes')
@@ -118,5 +120,36 @@ describe('酷狗（KugouMusic.NET 协议移植）', () => {
     expect(parseKugouQrPoll({ status: 1, data: { status: 4, token: 'tk', userid: 12345, nickname: '听友' } }))
       .toEqual({ state: 'success', session: { token: 'tk', userid: '12345', nickname: '听友', pic: undefined } })
     expect(parseKugouQrPoll({ status: 1, data: { status: 2 } })).toEqual({ state: 'scanned' })
+  })
+})
+
+
+describe('千千 / 咪咕（提取自 myTV myMusic）', () => {
+  it('千千签名：参数按键名排序拼接 + SECRET 取 MD5', () => {
+    expect(qianqianSign({ appid: '16073360', word: '晴天' }, 1700000000))
+      .toBe(md5Hex('appid=16073360&timestamp=1700000000&word=晴天' + '0b50b02fd0d73a9c4c8c3a781c30845f'))
+  })
+
+  it('千千搜索：跳过 VIP 曲目，保留 TSID 与歌手', () => {
+    const text = JSON.stringify({ data: { typeTrack: [
+      { TSID: 'T10065639572', title: '笑眼晴天', duration: 240, pic: 'https://img.example/a.jpg', albumTitle: '专辑', isVip: 0, artist: [{ name: '老康' }] },
+      { TSID: 'T10065400429', title: '等晴天', isVip: 1, artist: [{ name: '周深' }] },
+    ] } })
+    expect(parseQianqianSearch(text)).toEqual([
+      { key: 'qianqian:T10065639572', provider: 'qianqian', source: 'qianqian', id: 'T10065639572', title: '笑眼晴天', artists: ['老康'], album: '专辑', duration: 240, pic: 'https://img.example/a.jpg' },
+    ])
+  })
+
+  it('咪咕搜索：从 songResultData.result 取 contentId / 歌手 / 封面', () => {
+    const text = JSON.stringify({ songResultData: { result: [{
+      name: '圣诞星（feat. 杨瑞代）', contentId: '600902000006889366', duration: '200',
+      singers: [{ id: '112', name: '周杰伦' }], albums: [{ id: '1', name: '圣诞星', img: '' }],
+      imgItems: [{ img: 'https://d.musicapp.migu.cn/x.webp' }],
+    }] } })
+    expect(parseMiguSearch(text)).toEqual([{
+      key: 'migu:600902000006889366', provider: 'migu', source: 'migu', id: '600902000006889366', title: '圣诞星（feat. 杨瑞代）',
+      artists: ['周杰伦'], album: '圣诞星', duration: 200, pic: 'https://d.musicapp.migu.cn/x.webp',
+    }])
+    expect(parseMiguSearch('{"songResultData":{"result":[]}}')).toEqual([])
   })
 })

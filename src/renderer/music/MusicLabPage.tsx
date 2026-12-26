@@ -32,6 +32,7 @@ const SOURCE_GROUPS: Array<{ label: string; hint: string; ids: string[] }> = [
   { label: 'GD 音乐台', hint: '签名接口 · 网易云 / TIDAL / JOOX / Apple Music / YouTube Music / Embeat', ids: ['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat'] },
   { label: '开源音源', hint: 'B 站音乐（wbi + dash）、酷我音乐（Listen1 / LX Music 同款公开接口）、Audius（开源去中心化曲库）、酷狗音乐（KugouMusic.NET 协议）', ids: ['bilibili', 'kuwo', 'audius', 'kugou'] },
   { label: '稳定兜底', hint: 'iTunes 试听（Apple 官方 Search API，30 秒试听片段）', ids: ['itunes'] },
+  { label: '提取自开源项目', hint: '千千音乐（myMusic QianqianProvider）、咪咕音乐（myMusic MiguProvider）', ids: ['qianqian', 'migu'] },
 ]
 
 export function MusicLabPage() {
@@ -167,7 +168,7 @@ export function MusicLabPage() {
           </div>
         </div>}
         {sourceId === 'kugou' && proxyReady && <KugouLoginPanel />}
-        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我、酷狗与 iTunes 试听需要本地代理，网页版里会自动禁用。</p>}
+        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我、酷狗、咪咕与 iTunes 试听需要本地代理，网页版里会自动禁用。</p>}
       </section>
 
       <section className="music-lab__results" aria-live="polite">

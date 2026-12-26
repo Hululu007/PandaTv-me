@@ -10,7 +10,7 @@ export type MusicFetchResult = { status: number; headers: Record<string, string>
 // 音乐平台的音频 CDN 域名各不相同（GD 的音频可能落在各家上游 CDN 上），
 // 因此只限制协议（https）并屏蔽环回 / 内网地址，防止这个 IPC 被当成访问本机服务的代理。
 const PRIVATE_HOST = /^(localhost|0\.0\.0\.0|127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|\[?::1\]?$)|(\.local|\.internal|\.localhost)$/i
-const REQUEST_HEADERS = new Set(['accept', 'accept-language', 'content-type', 'cookie', 'origin', 'range', 'referer', 'user-agent'])
+const REQUEST_HEADERS = new Set(['accept', 'accept-language', 'content-type', 'cookie', 'origin', 'range', 'referer', 'user-agent', 'channel', 'version'])
 const RESPONSE_HEADERS = ['content-type', 'content-length', 'content-range', 'accept-ranges', 'location']
 const MAX_BYTES = 48 * 1024 * 1024
 
