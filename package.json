@@ -41,7 +41,8 @@
     "export:drpy": "node scripts/export-drpy-routes.mjs",
     "probe:sources": "esbuild scripts/probe-sources.ts --bundle --platform=node --format=cjs --log-level=warning --outfile=.tmp/probe-sources.cjs && node .tmp/probe-sources.cjs",
     "probe:startup": "node scripts/probe-startup.mjs",
-    "sync:search-titles": "esbuild scripts/sync-search-titles.ts --bundle --platform=node --format=cjs --log-level=warning --outfile=.tmp/sync-search-titles.cjs && node .tmp/sync-search-titles.cjs"
+    "sync:search-titles": "esbuild scripts/sync-search-titles.ts --bundle --platform=node --format=cjs --log-level=warning --outfile=.tmp/sync-search-titles.cjs && node .tmp/sync-search-titles.cjs",
+    "deploy:cf": "npm run build:mobile && wrangler pages deploy dist-mobile --project-name=panda --branch=main --commit-dirty=true"
   },
   "build": {
     "appId": "com.panda.desktop",
