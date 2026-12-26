@@ -59,11 +59,11 @@ export async function qualityNetwork() {
     const record: NetworkCall = { host, path: url.pathname, q: url.searchParams.get('q') ?? url.searchParams.get('wd') ?? undefined,
       start: url.searchParams.get('start') ?? undefined, range: req.headers.range, status: 200 }
     calls.push(record)
-    if (host === 'cdn.jsdelivr.net' && url.pathname === '/gh/7788dev/PandaTv@master/resources/play-sources.json') {
+    if (host === 'cdn.jsdelivr.net' && url.pathname === '/gh/daniel-smith-9504/PandaTv@master/resources/play-sources.json') {
       json(res, fixtureSourceRules)
       return
     }
-    if (host === 'cdn.jsdelivr.net' && url.pathname === '/gh/7788dev/PandaTv@master/resources/drpy/official-routes.json') {
+    if (host === 'cdn.jsdelivr.net' && url.pathname === '/gh/daniel-smith-9504/PandaTv@master/resources/drpy/official-routes.json') {
       json(res, { ...drpyRules, version: drpyRules.version + 1 })
       return
     }

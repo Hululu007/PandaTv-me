@@ -1,22 +1,293 @@
 {
-  "version": 7,
-  "verifiedAt": "2026-12-02",
+  "version": 8,
+  "verifiedAt": "2026-12-26",
   "maxDropRatio": 0.15,
   "foreignBlockMaxSeconds": 60,
   "sources": [
-    { "key": "lzi", "name": "量子资源", "api": "https://cj.lzcaiji.com/api.php/provide/vod/", "enabled": true, "priority": 95, "adPaths": [], "fingerprints": [] },
-    { "key": "modu", "name": "魔都资源", "api": "https://www.mdzyapi.com/api.php/provide/vod/", "enabled": true, "priority": 92, "adPaths": [], "fingerprints": [] },
-    { "key": "ffzy", "name": "非凡资源", "api": "https://api.ffzyapi.com/api.php/provide/vod/", "enabled": true, "priority": 90, "adPaths": [], "fingerprints": [[4.866667, 3.333333, 5.6, 2.866667, 2.966667], [6.033333, 3.333333, 5.766667, 2.233333]] },
-    { "key": "ukzy", "name": "U酷资源", "api": "https://api.ukuapi88.com/api.php/provide/vod/", "enabled": true, "priority": 88, "adPaths": [], "fingerprints": [] },
-    { "key": "hongniu", "name": "红牛资源", "api": "https://www.hongniuzy2.com/api.php/provide/vod/", "enabled": true, "priority": 85, "adPaths": [], "fingerprints": [], "excludedRecordIds": ["71759"] },
-    { "key": "ikun", "name": "爱坤资源", "api": "https://ikunzyapi.com/api.php/provide/vod/", "enabled": true, "priority": 82, "adPaths": [], "fingerprints": [] },
-    { "key": "guangsu", "name": "光速资源", "api": "https://api.guangsuapi.com/api.php/provide/vod/", "enabled": true, "priority": 78, "adPaths": [], "fingerprints": [] },
-    { "key": "wujin", "name": "无尽资源", "api": "https://api.wujinapi.com/api.php/provide/vod/", "enabled": true, "priority": 74, "adPaths": [], "fingerprints": [] },
-    { "key": "360zy", "name": "360资源", "api": "https://360zy.com/api.php/provide/vod/", "enabled": true, "priority": 60, "adPaths": [], "fingerprints": [[5, 5, 5, 2.567]] },
-    { "key": "subo", "name": "速播资源", "api": "https://subocaiji.com/api.php/provide/vod/", "enabled": false, "priority": 45, "adPaths": [], "fingerprints": [] },
-    { "key": "huya", "name": "虎牙资源", "api": "https://www.huyaapi.com/api.php/provide/vod/", "enabled": false, "priority": 42, "adPaths": [], "fingerprints": [] },
-    { "key": "bfzy", "name": "暴风资源", "api": "https://bfzyapi.com/api.php/provide/vod/", "enabled": false, "priority": 40, "adPaths": ["/video/adjump/"], "fingerprints": [] },
-    { "key": "dyttzy", "name": "电影天堂", "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/", "enabled": false, "priority": 35, "adPaths": [], "fingerprints": [[5.567, 2.933, 5.7, 3.333, 1.533], [6.667, 2.133, 3.233, 3.733]] },
-    { "key": "jyzy", "name": "金鹰资源", "api": "https://jyzyapi.com/api.php/provide/vod/", "enabled": false, "priority": 32, "adPaths": [], "fingerprints": [] }
+    {
+      "key": "lzi",
+      "name": "量子资源",
+      "api": "https://kvideo.ssure.net/p/lzcaiji?url=https%3A%2F%2Fcj.lzcaiji.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 95,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "modu",
+      "name": "魔都资源",
+      "api": "https://kvideo.ssure.net/p/mdzyapi?url=https%3A%2F%2Fwww.mdzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 92,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "api": "https://kvideo.ssure.net/p/ffzyapi?url=https%3A%2F%2Fapi.ffzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 90,
+      "adPaths": [],
+      "fingerprints": [
+        [
+          4.866667,
+          3.333333,
+          5.6,
+          2.866667,
+          2.966667
+        ],
+        [
+          6.033333,
+          3.333333,
+          5.766667,
+          2.233333
+        ]
+      ]
+    },
+    {
+      "key": "ukzy",
+      "name": "U酷资源",
+      "api": "https://kvideo.ssure.net/p/ukuapi88?url=https%3A%2F%2Fapi.ukuapi88.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 88,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛资源",
+      "api": "https://kvideo.ssure.net/p/hongniuzy2?url=https%3A%2F%2Fwww.hongniuzy2.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 85,
+      "adPaths": [],
+      "fingerprints": [],
+      "excludedRecordIds": [
+        "71759"
+      ]
+    },
+    {
+      "key": "kv-iqiyi",
+      "name": "爱奇艺",
+      "api": "https://kvideo.ssure.net/p/iqiyi?url=https%3A%2F%2Fiqiyizyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 84,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "ikun",
+      "name": "爱坤资源",
+      "api": "https://kvideo.ssure.net/p/ikun?url=https%3A%2F%2Fikunzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 82,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-dbzy",
+      "name": "豆瓣资源",
+      "api": "https://kvideo.ssure.net/p/dbzy5?url=https%3A%2F%2Fcaiji.dbzy5.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 82,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-maotai",
+      "name": "茅台资源",
+      "api": "https://kvideo.ssure.net/p/maotaizy?url=https%3A%2F%2Fcaiji.maotaizy.cc%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 80,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "api": "https://kvideo.ssure.net/p/guangsuapi?url=https%3A%2F%2Fapi.guangsuapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 78,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-wolong",
+      "name": "卧龙资源",
+      "api": "https://kvideo.ssure.net/p/wolongzyw?url=https%3A%2F%2Fwolongzyw.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 78,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-maoyan",
+      "name": "猫眼资源",
+      "api": "https://kvideo.ssure.net/p/maoyanapi?url=https%3A%2F%2Fapi.maoyanapi.top%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 72,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-360zy",
+      "name": "360 资源",
+      "api": "https://kvideo.ssure.net/p/360zyzz?url=https%3A%2F%2F360zyzz.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 68,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-jisu",
+      "name": "极速资源",
+      "api": "https://kvideo.ssure.net/p/js?url=https%3A%2F%2Fjszyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 66,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-zuida",
+      "name": "最大资源",
+      "api": "https://kvideo.ssure.net/p/zuidapi?url=https%3A%2F%2Fapi.zuidapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 58,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-wujin",
+      "name": "无尽资源",
+      "api": "https://kvideo.ssure.net/p/wujinapi?url=https%3A%2F%2Fapi.wujinapi.me%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 56,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-xinlang",
+      "name": "新浪资源",
+      "api": "https://kvideo.ssure.net/p/xinlangapi?url=https%3A%2F%2Fapi.xinlangapi.com%2Fxinlangapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 54,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-wangwang",
+      "name": "旺旺资源",
+      "api": "https://kvideo.ssure.net/p/wwzy?url=https%3A%2F%2Fapi.wwzy.tv%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 52,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-aidan",
+      "name": "艾旦影视",
+      "api": "https://kvideo.ssure.net/p/lovedan?url=https%3A%2F%2Flovedan.net%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-bdzy",
+      "name": "百度云zy",
+      "api": "https://kvideo.ssure.net/p/apibdzy?url=https%3A%2F%2Fapi.apibdzy.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-hhzy",
+      "name": "豪华资源",
+      "api": "https://kvideo.ssure.net/p/hh?url=https%3A%2F%2Fhhzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-jinying",
+      "name": "金鹰点播",
+      "api": "https://kvideo.ssure.net/p/jinying?url=https%3A%2F%2Fjinyingzy.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-modudm",
+      "name": "魔都动漫",
+      "api": "https://kvideo.ssure.net/p/moduapi?url=https%3A%2F%2Fcaiji.moduapi.cc%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-piaoling",
+      "name": "飘零资源",
+      "api": "https://kvideo.ssure.net/p/p2100?url=https%3A%2F%2Fp2100.net%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": false,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "kv-ryzy",
+      "name": "如意资源",
+      "api": "https://kvideo.ssure.net/p/rycjapi?url=https%3A%2F%2Fcj.rycjapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 48,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "subo",
+      "name": "速播资源",
+      "api": "https://kvideo.ssure.net/p/subocaiji?url=https%3A%2F%2Fsubocaiji.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 45,
+      "adPaths": [],
+      "fingerprints": []
+    },
+    {
+      "key": "bfzy",
+      "name": "暴风资源",
+      "api": "https://kvideo.ssure.net/p/bf?url=https%3A%2F%2Fbfzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 40,
+      "adPaths": [
+        "/video/adjump/"
+      ],
+      "fingerprints": []
+    },
+    {
+      "key": "dyttzy",
+      "name": "电影天堂",
+      "api": "https://kvideo.ssure.net/p/dyttzyapi?url=http%3A%2F%2Fcaiji.dyttzyapi.com%2Fapi.php%2Fprovide%2Fvod",
+      "enabled": true,
+      "priority": 35,
+      "adPaths": [],
+      "fingerprints": [
+        [
+          5.567,
+          2.933,
+          5.7,
+          3.333,
+          1.533
+        ],
+        [
+          6.667,
+          2.133,
+          3.233,
+          3.733
+        ]
+      ]
+    }
   ]
 }
