@@ -3,6 +3,7 @@ import { dataAttr, EmptyState, ErrorState, Icon } from '../components'
 import { errorText, useRemote } from '../state'
 import { MUSIC_SOURCES, findSource, searchMusic, hasMusicProxy, resolveMusic, fetchAudio, sourceAvailable } from './index'
 import type { MusicSourceOption, MusicTrack } from './types'
+import { kugouQrCode, kugouQrPoll, kugouSession, logoutKugou, type KugouQr } from './kugou'
 
 const QUALITY_OPTIONS: Array<{ value: string; label: string }> = [
   { value: '128', label: '标准 128K' },
@@ -29,7 +30,7 @@ function guessType(track: MusicTrack, url: string): string {
 
 const SOURCE_GROUPS: Array<{ label: string; hint: string; ids: string[] }> = [
   { label: 'GD 音乐台', hint: '签名接口 · 网易云 / TIDAL / JOOX / Apple Music / YouTube Music / Embeat', ids: ['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat'] },
-  { label: '开源音源', hint: 'B 站音乐（wbi + dash）、酷我音乐（Listen1 / LX Music 同款公开接口）、Audius（开源去中心化曲库）', ids: ['bilibili', 'kuwo', 'audius'] },
+  { label: '开源音源', hint: 'B 站音乐（wbi + dash）、酷我音乐（Listen1 / LX Music 同款公开接口）、Audius（开源去中心化曲库）、酷狗音乐（KugouMusic.NET 协议）', ids: ['bilibili', 'kuwo', 'audius', 'kugou'] },
   { label: '稳定兜底', hint: 'iTunes 试听（Apple 官方 Search API，30 秒试听片段）', ids: ['itunes'] },
 ]
 
@@ -165,7 +166,8 @@ export function MusicLabPage() {
                 onClick={() => setQuality(option.value)}>{option.label}</button>)}
           </div>
         </div>}
-        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我与 iTunes 试听需要本地代理，网页版里会自动禁用。</p>}
+        {sourceId === 'kugou' && proxyReady && <KugouLoginPanel />}
+        {!proxyReady && <p className="music-lab__note">当前是纯静态网页版：B 站音乐、酷我、酷狗与 iTunes 试听需要本地代理，网页版里会自动禁用。</p>}
       </section>
 
       <section className="music-lab__results" aria-live="polite">
@@ -227,4 +229,65 @@ export function MusicLabPage() {
       {hasResult && <span className="music-player__count">{tracks.length} 首 · {source.short}</span>}
     </footer>
   </main>
+}
+
+/** 酷狗播放必须登录：按 KugouMusic.NET 的协议展示扫码二维码并轮询扫码状态。 */
+function KugouLoginPanel() {
+  const [session, setSession] = useState(() => kugouSession())
+  const [qr, setQr] = useState<KugouQr | null>(null)
+  const [status, setStatus] = useState<'idle' | 'loading' | 'waiting' | 'scanned' | 'expired' | 'error'>('idle')
+  const [error, setError] = useState('')
+  const timer = useRef(0)
+  const polling = useRef(false)
+  const stop = () => { if (timer.current) { window.clearInterval(timer.current); timer.current = 0 } }
+  useEffect(() => () => stop(), [])
+
+  const start = async () => {
+    stop()
+    setStatus('loading')
+    setError('')
+    setQr(null)
+    try {
+      const next = await kugouQrCode()
+      setQr(next)
+      setStatus('waiting')
+      timer.current = window.setInterval(async () => {
+        if (polling.current) return
+        polling.current = true
+        try {
+          const result = await kugouQrPoll(next.key)
+          if (result.state === 'success' && result.session) { stop(); setSession(result.session); setQr(null); setStatus('idle') }
+          else if (result.state === 'scanned') setStatus('scanned')
+          else if (result.state === 'expired') { stop(); setStatus('expired') }
+        } catch { /* 轮询偶发失败忽略，下一轮继续 */ } finally { polling.current = false }
+      }, 2500)
+    } catch (problem) {
+      setStatus('error')
+      setError(errorText(problem) || (problem instanceof Error ? problem.message : '获取酷狗登录二维码失败'))
+    }
+  }
+
+  const logout = () => { logoutKugou(); stop(); setQr(null); setStatus('idle'); setSession(null) }
+
+  if (session) return <div className="music-lab__group">
+    <div className="music-lab__group-label">酷狗账号<span>已登录，可播放酷狗曲库（128 / 320 / 无损 / Hi-Res 按档回退）</span></div>
+    <div className="music-lab__chips">
+      <span className="chip" aria-pressed>{session.nickname || `UID ${session.userid}`}</span>
+      <button type="button" className="chip" onClick={logout}>退出登录</button>
+    </div>
+  </div>
+
+  return <div className="music-lab__group">
+    <div className="music-lab__group-label">酷狗账号<span>酷狗在线播放需要登录：用酷狗 App 扫一扫下方二维码</span></div>
+    {qr ? <div className="music-lab__qr">
+      <img src={qr.image} alt="酷狗登录二维码" width={180} height={180} />
+      <div className="music-lab__qr-side">
+        <span>{status === 'scanned' ? '已扫码，请在手机上确认登录' : status === 'expired' ? '二维码已过期，请刷新' : '请用酷狗 App 扫码登录'}</span>
+        <button type="button" className="chip" onClick={() => void start()}>刷新二维码</button>
+      </div>
+    </div> : <div className="music-lab__chips">
+      <button type="button" className="chip" disabled={status === 'loading'} onClick={() => void start()}>{status === 'loading' ? '二维码加载中…' : '扫码登录酷狗'}</button>
+    </div>}
+    {error && <p className="music-lab__note">{error}</p>}
+  </div>
 }

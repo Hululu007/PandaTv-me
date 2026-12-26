@@ -75,6 +75,31 @@
     color: var(--c-text-3);
   }
 
+  .music-lab__qr {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-4);
+    margin-top: var(--sp-2);
+  }
+
+  .music-lab__qr img {
+    width: 156px;
+    height: 156px;
+    border-radius: var(--r-3, 12px);
+    background: #fff;
+    object-fit: contain;
+  }
+
+  .music-lab__qr-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--sp-2);
+    font-size: var(--fs-13);
+    color: var(--c-text-3);
+  }
+
   .music-lab__results {
     margin-top: var(--sp-8);
   }

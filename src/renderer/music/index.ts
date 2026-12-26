@@ -5,6 +5,7 @@
 //   3. 酷我音乐（Listen1 / LX Music 长期使用的公开接口）
 //   4. Audius（开源去中心化音乐平台公开 API，全曲，带 CORS）
 //   5. iTunes 试听（Apple 官方 Search API，30 秒试听片段，最稳兜底）
+//   6. 酷狗音乐（移植自开源项目 KugouMusic.NET 的搜索 / 取址 / 扫码登录协议；播放需扫码登录）
 import { BILIBILI_AUDIO_HEADERS, bilibiliResolve, bilibiliSearch } from './bilibili'
 import { gdCover, gdResolve, gdSearch } from './gd'
 import { hasMusicProxy, musicFetch, MUSIC_UA } from './http'
@@ -12,6 +13,7 @@ export { hasMusicProxy }
 import { kuwoResolve, kuwoSearch } from './kuwo'
 import { audiusResolve, audiusSearch } from './audius'
 import { itunesResolve, itunesSearch } from './itunes'
+import { kugouResolve, kugouSearch } from './kugou'
 import type { MusicQuality, MusicSourceOption, MusicTrack } from './types'
 
 export type { MusicQuality, MusicSourceOption, MusicTrack }
@@ -27,6 +29,7 @@ export const MUSIC_SOURCES: MusicSourceOption[] = [
   { id: 'kuwo', label: '酷我音乐', short: '酷我', provider: 'kuwo', qualities: ['128', '192', '320'], needsProxy: true },
   { id: 'audius', label: 'Audius', short: 'Audius', provider: 'audius' },
   { id: 'itunes', label: 'iTunes 试听', short: 'iTunes', provider: 'itunes', needsProxy: true },
+  { id: 'kugou', label: '酷狗音乐', short: '酷狗', provider: 'kugou', qualities: ['128', '320', '740', '999'], needsProxy: true },
 ]
 
 export function findSource(id: string): MusicSourceOption {
@@ -46,6 +49,7 @@ export async function searchMusic(sourceId: string, keyword: string, page = 1): 
   if (source.provider === 'bilibili') return bilibiliSearch(word, page)
   if (source.provider === 'audius') return audiusSearch(word, page)
   if (source.provider === 'itunes') return page > 1 ? [] : itunesSearch(word)
+  if (source.provider === 'kugou') return kugouSearch(word, page)
   return kuwoSearch(word, page)
 }
 
@@ -54,6 +58,7 @@ export async function resolveMusic(track: MusicTrack, quality: MusicQuality | st
   if (track.provider === 'bilibili') return bilibiliResolve(track.id)
   if (track.provider === 'audius') return audiusResolve(track.id)
   if (track.provider === 'itunes') return itunesResolve(track.id)
+  if (track.provider === 'kugou') return kugouResolve(track, quality)
   return kuwoResolve(track.id, quality)
 }
 

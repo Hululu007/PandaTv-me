@@ -6,11 +6,12 @@ import { computeGdSign, gdTimeSyncedAt } from '../src/renderer/music/gd'
 import { md5Hex } from '../src/shared/hash'
 import { parseAudiusTracks } from '../src/renderer/music/audius'
 import { parseItunesTracks } from '../src/renderer/music/itunes'
+import { kugouSign, parseKugouQrPoll, parseKugouSearch } from '../src/renderer/music/kugou'
 
 describe('Music Lab 音源', () => {
   it('注册了 GD 音乐台、B 站音乐、酷我（开源音源）以及 Audius / iTunes 稳定源', () => {
     const ids = MUSIC_SOURCES.map(source => source.id)
-    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo', 'audius', 'itunes']))
+    expect(ids).toEqual(expect.arrayContaining(['gd-netease', 'gd-tidal', 'gd-joox', 'gd-apple', 'gd-ytmusic', 'gd-embeat', 'bilibili', 'kuwo', 'audius', 'itunes', 'kugou']))
     expect(findSource('bilibili').provider).toBe('bilibili')
     expect(findSource('audius').provider).toBe('audius')
     expect(findSource('itunes').provider).toBe('itunes')
@@ -87,5 +88,35 @@ describe('GD 音乐台签名', () => {
     const sign = computeGdSign(encodeURIComponent('晴天'))
     expect(sign).toMatch(/^[0-9A-F]{8}$/)
     expect(gdTimeSyncedAt()).toBeGreaterThanOrEqual(0)
+  })
+})
+
+
+describe('酷狗（KugouMusic.NET 协议移植）', () => {
+  it('请求签名 = MD5(salt + 按键名排序的 k=v + salt)', () => {
+    const salt = 'LnT6xpN3khm36zse0QzvmgTZ3waWdRSA'
+    expect(kugouSign({ b: '2', a: '1' })).toBe(md5Hex(salt + 'a=1b=2' + salt))
+    expect(kugouSign({ qrcode: 'k', plat: '4' }, 'NVPh5oo715z5DIWAeQlhMDsWXXQV4hwt')).toBe(md5Hex('NVPh5oo715z5DIWAeQlhMDsWXXQV4hwt' + 'plat=4qrcode=k' + 'NVPh5oo715z5DIWAeQlhMDsWXXQV4hwt'))
+  })
+
+  it('搜索结果：保留各音质 hash，封面占位符换成 400', () => {
+    const text = JSON.stringify({ data: { lists: [{
+      FileName: '周杰伦 - 晴天', SingerName: '周杰伦', AlbumName: '叶惠美', FileHash: 'B3A52A7A958BF0AED0EBFBA2E9A818B7', Duration: 269,
+      Image: 'http://imge.kugou.com/stdmusic/{size}/a.jpg', HQ: { Hash: '1B56' }, SQ: { Hash: '0A69' }, Res: { Hash: 'D667' },
+    }, { FileName: '没有 hash' }] } })
+    expect(parseKugouSearch(text)).toEqual([{
+      key: 'kugou:b3a52a7a958bf0aed0ebfba2e9a818b7', provider: 'kugou', source: 'kugou', id: 'b3a52a7a958bf0aed0ebfba2e9a818b7',
+      title: '周杰伦 - 晴天', artists: ['周杰伦'], album: '叶惠美', duration: 269, pic: 'http://imge.kugou.com/stdmusic/400/a.jpg',
+      hashes: { '320': '1b56', '740': '0a69', '999': 'd667' },
+    }])
+  })
+
+  it('扫码轮询：20010 等待、20011 已扫码、data.status=4 成功', () => {
+    expect(parseKugouQrPoll({ status: 0, error_code: 20010 })).toEqual({ state: 'waiting' })
+    expect(parseKugouQrPoll({ status: 0, error_code: 20011 })).toEqual({ state: 'scanned' })
+    expect(parseKugouQrPoll({ status: 0, error_code: 20012 })).toEqual({ state: 'expired' })
+    expect(parseKugouQrPoll({ status: 1, data: { status: 4, token: 'tk', userid: 12345, nickname: '听友' } }))
+      .toEqual({ state: 'success', session: { token: 'tk', userid: '12345', nickname: '听友', pic: undefined } })
+    expect(parseKugouQrPoll({ status: 1, data: { status: 2 } })).toEqual({ state: 'scanned' })
   })
 })
