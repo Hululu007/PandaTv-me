@@ -62,37 +62,37 @@
     "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/emscripten-module.wasm"
   },
   "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi-legacy.mjs": {
-    "file": "assets/ffi-legacy-7VU-fUR9.js",
+    "file": "assets/ffi-legacy-C7CqF83b.js",
     "name": "ffi",
     "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi-legacy.mjs",
     "isDynamicEntry": true,
     "imports": [
-      "_js-spider-legacy-B9gomKUl.js",
+      "_js-spider-legacy-B2b7ZDBX.js",
       "index-legacy.html",
-      "_bridge-legacy-FZM4dgw7.js",
+      "_bridge-legacy-uHkx_IdJ.js",
       "_hash-legacy-BhLfDBgq.js",
       "_playback-metrics-legacy-JZRLob0H.js",
       "_local-spiders-legacy-C5aGliEZ.js",
       "_index-legacy-DtoC31Xs.js",
       "__commonjsHelpers-legacy-Caq0jNML.js",
-      "_custom-routes-legacy-HmL8BpoH.js"
+      "_custom-routes-legacy-CVQU0pVh.js"
     ]
   },
   "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi.mjs": {
-    "file": "assets/ffi-DGReexw1.js",
+    "file": "assets/ffi-D_tSrYqB.js",
     "name": "ffi",
     "src": "../../node_modules/@jitl/quickjs-wasmfile-release-asyncify/dist/ffi.mjs",
     "isDynamicEntry": true,
     "imports": [
-      "_js-spider-CUReDG3s.js",
+      "_js-spider-DjZBuEQY.js",
       "index.html",
-      "_bridge-v5FnDskx.js",
+      "_bridge-mr4d61nr.js",
       "_hash-CzKd-X9J.js",
       "_playback-metrics-CIkCay58.js",
       "_local-spiders-C5CVE83b.js",
       "_index-D32G0C3j.js",
       "__commonjsHelpers-BvkkSqj2.js",
-      "_custom-routes-DEpO136p.js"
+      "_custom-routes-DtoSV9E_.js"
     ]
   },
   "../../node_modules/hls.js/dist/hls-legacy.mjs": {
@@ -108,37 +108,37 @@
     "isDynamicEntry": true
   },
   "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs": {
-    "file": "assets/module-asyncify-2EFITU5U-legacy-BBz4kYFd.js",
+    "file": "assets/module-asyncify-2EFITU5U-legacy-PFA-bi0h.js",
     "name": "module-asyncify-2EFITU5U",
     "src": "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs",
     "isDynamicEntry": true,
     "imports": [
-      "_js-spider-legacy-B9gomKUl.js",
+      "_js-spider-legacy-B2b7ZDBX.js",
       "index-legacy.html",
-      "_bridge-legacy-FZM4dgw7.js",
+      "_bridge-legacy-uHkx_IdJ.js",
       "_hash-legacy-BhLfDBgq.js",
       "_playback-metrics-legacy-JZRLob0H.js",
       "_local-spiders-legacy-C5aGliEZ.js",
       "_index-legacy-DtoC31Xs.js",
       "__commonjsHelpers-legacy-Caq0jNML.js",
-      "_custom-routes-legacy-HmL8BpoH.js"
+      "_custom-routes-legacy-CVQU0pVh.js"
     ]
   },
   "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs": {
-    "file": "assets/module-asyncify-2EFITU5U-DpBWv63F.js",
+    "file": "assets/module-asyncify-2EFITU5U-CAis8A-c.js",
     "name": "module-asyncify-2EFITU5U",
     "src": "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs",
     "isDynamicEntry": true,
     "imports": [
-      "_js-spider-CUReDG3s.js",
+      "_js-spider-DjZBuEQY.js",
       "index.html",
-      "_bridge-v5FnDskx.js",
+      "_bridge-mr4d61nr.js",
       "_hash-CzKd-X9J.js",
       "_playback-metrics-CIkCay58.js",
       "_local-spiders-C5CVE83b.js",
       "_index-D32G0C3j.js",
       "__commonjsHelpers-BvkkSqj2.js",
-      "_custom-routes-DEpO136p.js"
+      "_custom-routes-DtoSV9E_.js"
     ]
   },
   "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es-legacy.js": {
@@ -934,39 +934,39 @@
     "isEntry": true
   },
   "../main/danmu/service-legacy.ts": {
-    "file": "assets/service-legacy-BqiY5FbS.js",
+    "file": "assets/service-legacy-BzdwZ44X.js",
     "name": "service",
     "src": "../main/danmu/service-legacy.ts",
     "isDynamicEntry": true,
     "imports": [
       "_hash-legacy-BhLfDBgq.js",
-      "_bridge-legacy-FZM4dgw7.js",
+      "_bridge-legacy-uHkx_IdJ.js",
       "index-legacy.html",
       "_playback-metrics-legacy-JZRLob0H.js"
     ]
   },
   "../main/danmu/service.ts": {
-    "file": "assets/service-BJkRtBZp.js",
+    "file": "assets/service-D_x0ZcSu.js",
     "name": "service",
     "src": "../main/danmu/service.ts",
     "isDynamicEntry": true,
     "imports": [
       "_hash-CzKd-X9J.js",
-      "_bridge-v5FnDskx.js",
+      "_bridge-mr4d61nr.js",
       "index.html",
       "_playback-metrics-CIkCay58.js"
     ]
   },
   "../renderer/MobileDanmuOverlay-legacy.tsx": {
-    "file": "assets/MobileDanmuOverlay-legacy-BpQCgSOg.js",
+    "file": "assets/MobileDanmuOverlay-legacy-DBFUNAsD.js",
     "name": "MobileDanmuOverlay",
     "src": "../renderer/MobileDanmuOverlay-legacy.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_App-legacy-CB-EaIUb.js",
+      "_App-legacy-Bm6ourC6.js",
       "_index-legacy-B-tTjz2Z.js",
       "__commonjsHelpers-legacy-Caq0jNML.js",
-      "_Player-legacy-Dtv6YMOn.js",
+      "_Player-legacy-B7J8ffXY.js",
       "index-legacy.html",
       "_index-legacy-Bl1BhYw4.js",
       "_index-legacy-FJVaYrOZ.js",
@@ -978,15 +978,15 @@
     ]
   },
   "../renderer/MobileDanmuOverlay.tsx": {
-    "file": "assets/MobileDanmuOverlay-Bcs_xAhu.js",
+    "file": "assets/MobileDanmuOverlay-D8Phswxc.js",
     "name": "MobileDanmuOverlay",
     "src": "../renderer/MobileDanmuOverlay.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_App-BW4-2TkK.js",
+      "_App-DVBEFpEf.js",
       "_index-BTdbaYDe.js",
       "__commonjsHelpers-BvkkSqj2.js",
-      "_Player-D4CGX8Is.js",
+      "_Player-Bj0vZUJn.js",
       "index.html",
       "_index-BtIQMdgs.js",
       "_index-BUW9V29z.js",
@@ -1005,8 +1005,8 @@
     "file": "assets/sprite-DEfArrkq.svg",
     "src": "../renderer/icons/sprite.svg"
   },
-  "_App-BW4-2TkK.js": {
-    "file": "assets/App-BW4-2TkK.js",
+  "_App-DVBEFpEf.js": {
+    "file": "assets/App-DVBEFpEf.js",
     "name": "App",
     "isDynamicEntry": true,
     "imports": [
@@ -1084,16 +1084,16 @@
       "../../resources/licenses/OkHttp-Public-Suffix-NOTICE.txt?raw",
       "../../resources/licenses/jsoup-MIT.txt?raw",
       "../../resources/licenses/SLF4J-MIT.txt?raw",
-      "_Player-D4CGX8Is.js",
-      "_Player-D4CGX8Is.js"
+      "_Player-Bj0vZUJn.js",
+      "_Player-Bj0vZUJn.js"
     ],
     "assets": [
       "assets/logo-mark-BHCvyW2z.svg",
       "assets/sprite-DEfArrkq.svg"
     ]
   },
-  "_App-legacy-CB-EaIUb.js": {
-    "file": "assets/App-legacy-CB-EaIUb.js",
+  "_App-legacy-Bm6ourC6.js": {
+    "file": "assets/App-legacy-Bm6ourC6.js",
     "name": "App",
     "isDynamicEntry": true,
     "imports": [
@@ -1171,21 +1171,21 @@
       "../../resources/licenses/OkHttp-Public-Suffix-NOTICE-legacy.txt?raw",
       "../../resources/licenses/jsoup-MIT-legacy.txt?raw",
       "../../resources/licenses/SLF4J-MIT-legacy.txt?raw",
-      "_Player-legacy-Dtv6YMOn.js",
-      "_Player-legacy-Dtv6YMOn.js"
+      "_Player-legacy-B7J8ffXY.js",
+      "_Player-legacy-B7J8ffXY.js"
     ],
     "assets": [
       "assets/logo-mark-BHCvyW2z.svg",
       "assets/sprite-DEfArrkq.svg"
     ]
   },
-  "_Player-D4CGX8Is.js": {
-    "file": "assets/Player-D4CGX8Is.js",
+  "_Player-Bj0vZUJn.js": {
+    "file": "assets/Player-Bj0vZUJn.js",
     "name": "Player",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_App-BW4-2TkK.js",
+      "_App-DVBEFpEf.js",
       "_index-BTdbaYDe.js",
       "_hash-CzKd-X9J.js",
       "_rules-DAligSK2.js",
@@ -1198,13 +1198,13 @@
       "../../node_modules/hls.js/dist/hls.mjs"
     ]
   },
-  "_Player-legacy-Dtv6YMOn.js": {
-    "file": "assets/Player-legacy-Dtv6YMOn.js",
+  "_Player-legacy-B7J8ffXY.js": {
+    "file": "assets/Player-legacy-B7J8ffXY.js",
     "name": "Player",
     "isDynamicEntry": true,
     "imports": [
       "index-legacy.html",
-      "_App-legacy-CB-EaIUb.js",
+      "_App-legacy-Bm6ourC6.js",
       "_index-legacy-B-tTjz2Z.js",
       "_hash-legacy-BhLfDBgq.js",
       "_rules-legacy-DgwTFABz.js",
@@ -1233,8 +1233,8 @@
     "file": "assets/alignment-legacy-C6CUeOrj.js",
     "name": "alignment"
   },
-  "_bridge-legacy-FZM4dgw7.js": {
-    "file": "assets/bridge-legacy-FZM4dgw7.js",
+  "_bridge-legacy-uHkx_IdJ.js": {
+    "file": "assets/bridge-legacy-uHkx_IdJ.js",
     "name": "bridge",
     "isDynamicEntry": true,
     "imports": [
@@ -1243,14 +1243,14 @@
       "_playback-metrics-legacy-JZRLob0H.js"
     ],
     "dynamicImports": [
-      "_custom-routes-legacy-HmL8BpoH.js",
+      "_custom-routes-legacy-CVQU0pVh.js",
       "drpy-routes-legacy.ts",
       "playback-legacy.ts",
       "../main/danmu/service-legacy.ts"
     ]
   },
-  "_bridge-v5FnDskx.js": {
-    "file": "assets/bridge-v5FnDskx.js",
+  "_bridge-mr4d61nr.js": {
+    "file": "assets/bridge-mr4d61nr.js",
     "name": "bridge",
     "isDynamicEntry": true,
     "imports": [
@@ -1259,7 +1259,7 @@
       "_playback-metrics-CIkCay58.js"
     ],
     "dynamicImports": [
-      "_custom-routes-DEpO136p.js",
+      "_custom-routes-DtoSV9E_.js",
       "drpy-routes.ts",
       "playback.ts",
       "../main/danmu/service.ts"
@@ -1285,33 +1285,33 @@
       "_index-legacy-Bl1BhYw4.js"
     ]
   },
-  "_custom-routes-DEpO136p.js": {
-    "file": "assets/custom-routes-DEpO136p.js",
+  "_custom-routes-DtoSV9E_.js": {
+    "file": "assets/custom-routes-DtoSV9E_.js",
     "name": "custom-routes",
     "isDynamicEntry": true,
     "imports": [
       "_hash-CzKd-X9J.js",
       "index.html",
-      "_bridge-v5FnDskx.js"
+      "_bridge-mr4d61nr.js"
     ],
     "dynamicImports": [
       "_index-BQBBnB55.js",
-      "_js-spider-CUReDG3s.js",
+      "_js-spider-DjZBuEQY.js",
       "tvbox-page.ts"
     ]
   },
-  "_custom-routes-legacy-HmL8BpoH.js": {
-    "file": "assets/custom-routes-legacy-HmL8BpoH.js",
+  "_custom-routes-legacy-CVQU0pVh.js": {
+    "file": "assets/custom-routes-legacy-CVQU0pVh.js",
     "name": "custom-routes",
     "isDynamicEntry": true,
     "imports": [
       "_hash-legacy-BhLfDBgq.js",
       "index-legacy.html",
-      "_bridge-legacy-FZM4dgw7.js"
+      "_bridge-legacy-uHkx_IdJ.js"
     ],
     "dynamicImports": [
       "_index-legacy-CRxQ6nTh.js",
-      "_js-spider-legacy-B9gomKUl.js",
+      "_js-spider-legacy-B2b7ZDBX.js",
       "tvbox-page-legacy.ts"
     ]
   },
@@ -1395,16 +1395,16 @@
     "file": "assets/index-legacy-FJVaYrOZ.js",
     "name": "index"
   },
-  "_js-spider-CUReDG3s.js": {
-    "file": "assets/js-spider-CUReDG3s.js",
+  "_js-spider-DjZBuEQY.js": {
+    "file": "assets/js-spider-DjZBuEQY.js",
     "name": "js-spider",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_bridge-v5FnDskx.js",
+      "_bridge-mr4d61nr.js",
       "_local-spiders-C5CVE83b.js",
       "_index-D32G0C3j.js",
-      "_custom-routes-DEpO136p.js"
+      "_custom-routes-DtoSV9E_.js"
     ],
     "dynamicImports": [
       "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U.mjs",
@@ -1415,16 +1415,16 @@
       "assets/emscripten-module-B1g2L2eS.wasm"
     ]
   },
-  "_js-spider-legacy-B9gomKUl.js": {
-    "file": "assets/js-spider-legacy-B9gomKUl.js",
+  "_js-spider-legacy-B2b7ZDBX.js": {
+    "file": "assets/js-spider-legacy-B2b7ZDBX.js",
     "name": "js-spider",
     "isDynamicEntry": true,
     "imports": [
       "index-legacy.html",
-      "_bridge-legacy-FZM4dgw7.js",
+      "_bridge-legacy-uHkx_IdJ.js",
       "_local-spiders-legacy-C5aGliEZ.js",
       "_index-legacy-DtoC31Xs.js",
-      "_custom-routes-legacy-HmL8BpoH.js"
+      "_custom-routes-legacy-CVQU0pVh.js"
     ],
     "dynamicImports": [
       "../../node_modules/quickjs-emscripten-core/dist/module-asyncify-2EFITU5U-legacy.mjs",
@@ -1471,56 +1471,56 @@
       "_hash-legacy-BhLfDBgq.js"
     ]
   },
-  "_source-rules-BWiXErvR.js": {
-    "file": "assets/source-rules-BWiXErvR.js",
+  "_source-rules-D1yYSoKg.js": {
+    "file": "assets/source-rules-D1yYSoKg.js",
     "name": "source-rules",
     "imports": [
       "_hash-CzKd-X9J.js",
-      "_custom-routes-DEpO136p.js",
-      "_bridge-v5FnDskx.js"
+      "_custom-routes-DtoSV9E_.js",
+      "_bridge-mr4d61nr.js"
     ]
   },
-  "_source-rules-legacy-uQmAKoXU.js": {
-    "file": "assets/source-rules-legacy-uQmAKoXU.js",
+  "_source-rules-legacy-C_4-WkVE.js": {
+    "file": "assets/source-rules-legacy-C_4-WkVE.js",
     "name": "source-rules",
     "imports": [
       "_hash-legacy-BhLfDBgq.js",
-      "_custom-routes-legacy-HmL8BpoH.js",
-      "_bridge-legacy-FZM4dgw7.js"
+      "_custom-routes-legacy-CVQU0pVh.js",
+      "_bridge-legacy-uHkx_IdJ.js"
     ]
   },
   "drpy-routes-legacy.ts": {
-    "file": "assets/drpy-routes-legacy-Cl-ZY2CY.js",
+    "file": "assets/drpy-routes-legacy-1o6ABMpE.js",
     "name": "drpy-routes",
     "src": "drpy-routes-legacy.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_source-rules-legacy-uQmAKoXU.js",
+      "_source-rules-legacy-C_4-WkVE.js",
       "_hash-legacy-BhLfDBgq.js",
-      "_custom-routes-legacy-HmL8BpoH.js",
-      "_bridge-legacy-FZM4dgw7.js",
+      "_custom-routes-legacy-CVQU0pVh.js",
+      "_bridge-legacy-uHkx_IdJ.js",
       "_drpy-script-legacy-B3Jvm3VY.js",
       "index-legacy.html",
       "_playback-metrics-legacy-JZRLob0H.js"
     ]
   },
   "drpy-routes.ts": {
-    "file": "assets/drpy-routes-DILbHz_F.js",
+    "file": "assets/drpy-routes-BpfX9Bip.js",
     "name": "drpy-routes",
     "src": "drpy-routes.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_source-rules-BWiXErvR.js",
+      "_source-rules-D1yYSoKg.js",
       "_hash-CzKd-X9J.js",
-      "_custom-routes-DEpO136p.js",
-      "_bridge-v5FnDskx.js",
+      "_custom-routes-DtoSV9E_.js",
+      "_bridge-mr4d61nr.js",
       "_drpy-script-ChXQTntr.js",
       "index.html",
       "_playback-metrics-CIkCay58.js"
     ]
   },
   "index-legacy.html": {
-    "file": "assets/index-legacy-nv2Pochc.js",
+    "file": "assets/index-legacy-CSaVsHRo.js",
     "name": "index",
     "src": "index-legacy.html",
     "isEntry": true,
@@ -1528,8 +1528,8 @@
       "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es-legacy.js",
       "_index-legacy-B-tTjz2Z.js",
       "_client-legacy-BodjpmQs.js",
-      "_App-legacy-CB-EaIUb.js",
-      "_bridge-legacy-FZM4dgw7.js"
+      "_App-legacy-Bm6ourC6.js",
+      "_bridge-legacy-uHkx_IdJ.js"
     ],
     "assets": [
       "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
@@ -1542,7 +1542,7 @@
     ]
   },
   "index.html": {
-    "file": "assets/index-CTTsigSx.js",
+    "file": "assets/index-cFIuPKkC.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -1550,8 +1550,8 @@
       "../../node_modules/resize-observer-polyfill/dist/ResizeObserver.es.js",
       "_index-BTdbaYDe.js",
       "_client-NDMrWSD_.js",
-      "_App-BW4-2TkK.js",
-      "_bridge-v5FnDskx.js"
+      "_App-DVBEFpEf.js",
+      "_bridge-mr4d61nr.js"
     ],
     "css": [
       "assets/index-DQQX5W08.css"
@@ -1567,16 +1567,16 @@
     ]
   },
   "playback-legacy.ts": {
-    "file": "assets/playback-legacy-PaLx3wq0.js",
+    "file": "assets/playback-legacy-BQyIjsNv.js",
     "name": "playback",
     "src": "playback-legacy.ts",
     "isDynamicEntry": true,
     "imports": [
       "_rules-legacy-DgwTFABz.js",
       "_hash-legacy-BhLfDBgq.js",
-      "_custom-routes-legacy-HmL8BpoH.js",
-      "_bridge-legacy-FZM4dgw7.js",
-      "_source-rules-legacy-uQmAKoXU.js",
+      "_custom-routes-legacy-CVQU0pVh.js",
+      "_bridge-legacy-uHkx_IdJ.js",
+      "_source-rules-legacy-C_4-WkVE.js",
       "_alignment-legacy-C6CUeOrj.js",
       "_local-spiders-legacy-C5aGliEZ.js",
       "_playback-metrics-legacy-JZRLob0H.js",
@@ -1584,16 +1584,16 @@
     ]
   },
   "playback.ts": {
-    "file": "assets/playback-BzTRYtki.js",
+    "file": "assets/playback-DYdMrNUf.js",
     "name": "playback",
     "src": "playback.ts",
     "isDynamicEntry": true,
     "imports": [
       "_rules-DAligSK2.js",
       "_hash-CzKd-X9J.js",
-      "_custom-routes-DEpO136p.js",
-      "_bridge-v5FnDskx.js",
-      "_source-rules-BWiXErvR.js",
+      "_custom-routes-DtoSV9E_.js",
+      "_bridge-mr4d61nr.js",
+      "_source-rules-D1yYSoKg.js",
       "_alignment-Bq9P2zeJ.js",
       "_local-spiders-C5CVE83b.js",
       "_playback-metrics-CIkCay58.js",
@@ -1601,14 +1601,14 @@
     ]
   },
   "tvbox-page-legacy.ts": {
-    "file": "assets/tvbox-page-legacy-Crp0PEpN.js",
+    "file": "assets/tvbox-page-legacy-BSzzMei8.js",
     "name": "tvbox-page",
     "src": "tvbox-page-legacy.ts",
     "isDynamicEntry": true,
     "imports": [
       "_index-legacy-DtoC31Xs.js",
-      "_bridge-legacy-FZM4dgw7.js",
-      "_custom-routes-legacy-HmL8BpoH.js",
+      "_bridge-legacy-uHkx_IdJ.js",
+      "_custom-routes-legacy-CVQU0pVh.js",
       "__commonjsHelpers-legacy-Caq0jNML.js",
       "index-legacy.html",
       "_hash-legacy-BhLfDBgq.js",
@@ -1616,14 +1616,14 @@
     ]
   },
   "tvbox-page.ts": {
-    "file": "assets/tvbox-page-BQ0zwSTm.js",
+    "file": "assets/tvbox-page-C8MZYNZx.js",
     "name": "tvbox-page",
     "src": "tvbox-page.ts",
     "isDynamicEntry": true,
     "imports": [
       "_index-D32G0C3j.js",
-      "_bridge-v5FnDskx.js",
-      "_custom-routes-DEpO136p.js",
+      "_bridge-mr4d61nr.js",
+      "_custom-routes-DtoSV9E_.js",
       "__commonjsHelpers-BvkkSqj2.js",
       "index.html",
       "_hash-CzKd-X9J.js",
